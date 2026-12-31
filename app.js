@@ -74,111 +74,93 @@
   const plans = [
     {
       key:'monthly',tone:'monthly',symbol:'◈',tag:'LILA',name:'Mensual',duration:'1',unit:'mes',
-      promo:'$99',promoUnit:'/ mes',regular:'$120',regularUnit:'/ mes',
-      summary:'Todas las herramientas de eShokFix y eShok Debloater durante 1 mes.',
+      promo:'$99',promoUnit:'/ mes',regular:'$119',regularUnit:'/ mes',
+      summary:'eShokFix y Debloater durante 1 mes.',
       bullets:[
-        'eShokFix completo: órdenes, clientes, servicios, inventario, caja, ventas y garantías.',
-        'eShok Debloater incluido durante el mismo mes.',
-        'Nuevos módulos y apps eShok incluidos mientras tu licencia esté activa.',
-        'Adaptaciones especiales para tu negocio con costo adicional.'
+        'eShokFix completo para tu taller.',
+        'Debloater incluido el mismo mes.',
+        'Nuevos módulos y apps incluidos.',
+        'Adaptaciones con costo adicional.'
       ],
       details:[
-        'Acceso durante 1 mes a las funciones de eShokFix: órdenes de servicio, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
-        'eShok Debloater se incluye sin contratar otra licencia y funciona durante el mismo periodo de tu licencia eShokFix.',
-        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos mientras tu licencia permanezca activa.',
-        'Puedes solicitar cambios personalizados para adaptar la aplicación a tu negocio; estas solicitudes tienen un costo adicional.',
-        'Promoción de $99 durante los primeros 3 meses para nuevas contrataciones en enero de 2027. Después, la mensualidad es de $120.'
+        'Acceso durante 1 mes a eShokFix completo: órdenes, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
+        'eShok Debloater incluido durante el mismo mes, sin contratar otra licencia.',
+        'Nuevos módulos y aplicaciones eShok incluidos mientras tu licencia esté activa.',
+        'Las adaptaciones y cambios personalizados para tu negocio tienen costo adicional.',
+        'Promoción de enero: $99 por mes. Precio normal: $119 por mes.'
       ],
       status:'VIGENCIA MENSUAL'
     },
     {
-      key:'quarterly',tone:'quarterly',symbol:'✧',tag:'LILA PREMIUM',name:'Trimestral',duration:'3',unit:'meses',
-      promo:'$297',promoUnit:'/ 3 meses',regular:'$360',regularUnit:'/ 3 meses',
-      summary:'Tres meses de eShokFix y eShok Debloater, con módulos y apps eShok incluidos.',
-      bullets:[
-        'eShokFix completo: órdenes, clientes, servicios, inventario, caja, ventas y garantías.',
-        'eShok Debloater incluido durante los mismos 3 meses.',
-        'Nuevos módulos y apps eShok incluidos mientras tu licencia esté activa.',
-        'Adaptaciones especiales para tu negocio con costo adicional.'
-      ],
-      details:[
-        'Acceso durante 3 meses a las funciones de eShokFix: órdenes de servicio, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
-        'eShok Debloater se incluye sin contratar otra licencia y funciona durante los mismos 3 meses.',
-        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos mientras tu licencia permanezca activa.',
-        'Puedes solicitar cambios personalizados para adaptar la aplicación a tu negocio; estas solicitudes tienen un costo adicional.',
-        'Precio promocional: $297 por 3 meses. Precio regular: $360 por 3 meses.'
-      ],
-      status:'VIGENCIA DE 3 MESES'
-    },
-    {
       key:'semiannual',tone:'semiannual',symbol:'◇',tag:'PLATA',name:'Semestral',duration:'6',unit:'meses',
-      promo:'$594',promoUnit:'/ 6 meses',regular:'$720',regularUnit:'/ 6 meses',
-      summary:'Seis meses de acceso al ecosistema eShok, con todas las funciones incluidas.',
+      promo:'$299',promoUnit:'/ 6 meses',regular:'$599',regularUnit:'/ 6 meses',
+      summary:'Seis meses de acceso a todo el ecosistema eShok.',
       bullets:[
-        'eShokFix completo: órdenes, clientes, servicios, inventario, caja, ventas y garantías.',
-        'eShok Debloater incluido durante los mismos 6 meses.',
-        'Nuevos módulos y apps eShok incluidos mientras tu licencia esté activa.',
-        'Adaptaciones especiales para tu negocio con costo adicional.'
+        'eShokFix completo durante 6 meses.',
+        'Debloater incluido por 6 meses.',
+        'Nuevos módulos y apps incluidos.',
+        'Adaptaciones con costo adicional.'
       ],
       details:[
-        'Acceso durante 6 meses a las funciones de eShokFix: órdenes de servicio, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
-        'eShok Debloater se incluye sin contratar otra licencia y funciona durante los mismos 6 meses.',
-        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos mientras tu licencia permanezca activa.',
-        'Puedes solicitar cambios personalizados para adaptar la aplicación a tu negocio; estas solicitudes tienen un costo adicional.',
-        'Precio promocional: $594 por 6 meses. Precio regular: $720 por 6 meses.'
+        'Acceso durante 6 meses a eShokFix completo: órdenes, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
+        'eShok Debloater incluido durante los mismos 6 meses, sin contratar otra licencia.',
+        'Nuevos módulos y aplicaciones eShok incluidos mientras tu licencia esté activa.',
+        'Las adaptaciones y cambios personalizados para tu negocio tienen costo adicional.',
+        'Promoción de enero: $299 por 6 meses. Precio normal: $599 por 6 meses.'
       ],
       status:'VIGENCIA DE 6 MESES'
     },
     {
       key:'annual',tone:'annual',symbol:'✦',tag:'ORO',name:'Anual',duration:'1',unit:'año',
-      promo:'$1,000',promoUnit:'/ año',regular:'$1,440',regularUnit:'/ año',
-      summary:'Un año completo y adaptaciones para tu negocio sin costo adicional.',
+      promo:'$999',promoUnit:'/ año',regular:'$1,199',regularUnit:'/ año',
+      summary:'Un año completo con personalizaciones incluidas.',
       bullets:[
-        'eShokFix completo y eShok Debloater durante 12 meses.',
-        'Nuevos módulos y apps eShok incluidos durante tu vigencia.',
-        'Solicita adaptaciones de la app para tu negocio sin costo adicional.',
-        'Actualizaciones y mejoras incluidas durante tu licencia.'
+        'eShokFix y Debloater durante 12 meses.',
+        'Nuevos módulos y apps incluidos.',
+        'Cambios adaptados a tu negocio sin costo.',
+        'Actualizaciones incluidas durante la vigencia.'
       ],
       details:[
-        'Acceso durante 12 meses a las funciones de eShokFix: órdenes de servicio, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
-        'eShok Debloater se incluye sin contratar otra licencia y funciona durante los mismos 12 meses.',
-        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos durante tu vigencia.',
-        'Puedes solicitar adaptaciones y cambios en tu aplicación para ajustarla a la operación de tu negocio sin costo adicional.',
-        'Precio promocional: $1,000 por 12 meses. Precio regular: $1,440 por año.'
+        'Acceso durante 12 meses a eShokFix completo: órdenes, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
+        'eShok Debloater incluido durante los mismos 12 meses.',
+        'Nuevos módulos y aplicaciones eShok incluidos durante tu vigencia.',
+        'Puedes solicitar cambios y adaptaciones directas en tu aplicación para ajustarla a tu negocio, sin cargos adicionales.',
+        'Promoción de enero: $999 por 1 año. Precio normal: $1,199 por 1 año.'
       ],
       status:'VIGENCIA ANUAL'
     },
     {
-      key:'lifetime',tone:'lifetime',symbol:'❖',tag:'DIAMANTE',name:'Fundador eShok',duration:'∞',unit:'',
-      promo:'$3,000',promoUnit:'pago único',regular:'Cotización directa',regularUnit:'',
-      summary:'Acceso permanente al ecosistema eShok y adaptaciones para tu negocio sin costo adicional.',
+      key:'lifetime',tone:'lifetime',symbol:'❖',tag:'FUNDADOR',name:'Fundador',duration:'∞',unit:'permanente',
+      promo:'$2,999',promoUnit:'pago único',regular:'Cotización por correo',regularUnit:'',
+      summary:'Acceso permanente y cambios personalizados sin costo.',
       bullets:[
         'Licencia permanente de eShokFix.',
-        'eShok Debloater incluido permanentemente.',
-        'Nuevos módulos y apps eShok incluidos en tu licencia.',
-        'Solicita adaptaciones de la app para tu negocio sin costo adicional.'
+        'Debloater y nuevas apps incluidos.',
+        'Cambios adaptados a tu negocio sin costo.',
+        'Después de enero: propuesta por correo.'
       ],
       details:[
         'Licencia permanente de eShokFix, sin fecha de vencimiento.',
-        'eShok Debloater se incluye como parte del ecosistema, también de forma permanente.',
-        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos en tu licencia.',
-        'Puedes solicitar adaptaciones y cambios en tu aplicación para ajustarla a la operación de tu negocio sin costo adicional.',
-        'Precio de lanzamiento: $3,000, pago único, para contrataciones del 1 al 31 de enero de 2027. Después de enero, el precio queda sujeto a cotización directa.'
+        'eShok Debloater y las nuevas aplicaciones del ecosistema eShok también quedan incluidos permanentemente.',
+        'Puedes solicitar cambios y adaptaciones directas en tu aplicación para ajustarla a tu negocio, sin cargos adicionales.',
+        'Durante enero de 2027: $2,999, pago único. Después del 31 de enero, la licencia Fundador queda sujeta a cotización y propuesta personalizada por correo.'
       ],
-      status:'FUNDADOR · SIN VENCIMIENTO',founder:true
+      status:'FUNDADOR · PERMANENTE',founder:true
     }
-  ];;
+  ];
 
   const promoLabel = promoState === 'upcoming' ? 'INICIA 1 ENERO 2027' : (promoState === 'active' ? 'PROMOCIÓN ENERO 2027' : 'PRECIO REGULAR');
 
   function cardMarkup(plan) {
     const duration = plan.unit ? plan.duration + ' <small>' + plan.unit + '</small>' : plan.duration;
-    const price = promoVisible ? plan.promo : (plan.key === 'lifetime' ? 'Cotización directa' : plan.regular);
+    const price = promoVisible ? plan.promo : (plan.key === 'lifetime' ? 'Cotización por correo' : plan.regular);
     const unit = promoVisible ? plan.promoUnit : (plan.key === 'lifetime' ? '' : plan.regularUnit);
     const regular = promoVisible
-      ? '<div class="price-regular"><del>' + plan.regular + '</del><span>' + (plan.key === 'lifetime' ? 'después: cotización' : 'precio regular') + '</span></div>'
-      : '<div class="price-regular"><span>' + (plan.key === 'lifetime' ? 'Consultar condiciones directamente' : 'Tarifa regular vigente') + '</span></div>';
-    const founder = plan.founder ? '<span class="founder-ribbon">✦ LICENCIA FUNDADOR ESHOK</span>' : '';
+      ? (plan.key === 'lifetime'
+        ? '<div class="price-regular"><span>Después de enero: cotización por correo</span></div>'
+        : '<div class="price-regular"><del>' + plan.regular + '</del><span>precio normal</span></div>')
+      : '<div class="price-regular"><span>' + (plan.key === 'lifetime' ? 'Solicita tu propuesta personalizada' : 'Precio normal vigente') + '</span></div>';
+    const founder = '';
     const items = plan.bullets.map((item) => '<li>' + item + '</li>').join('');
     return '<article class="license-card ' + plan.tone + '">' +
       '<div class="license-shine"></div><span class="firefly ff-a"></span><span class="firefly ff-b"></span><span class="firefly ff-c"></span>' +
@@ -201,10 +183,10 @@
   const note = document.getElementById('licenseNote');
   if (note) {
     note.textContent = promoState === 'upcoming'
-      ? '✦ Promoción de inicio de año disponible del 1 al 31 de enero de 2027. Las tarifas regulares aplican al terminar enero. La licencia Fundador eShok queda sujeta a cotización directa después de la promoción.'
+      ? '✦ Precios promocionales disponibles del 1 al 31 de enero de 2027. A partir del 1 de febrero aplican los precios normales. La licencia Fundador se cotiza por correo después de enero.'
       : (promoState === 'active'
-        ? '✦ Promoción de inicio de año válida hasta el 31 de enero de 2027. Las tarifas regulares aplican a partir del 1 de febrero. La licencia Fundador eShok queda sujeta a cotización directa después de la promoción.'
-        : '✦ Promoción de inicio de año concluida. Los precios mostrados corresponden a las tarifas regulares vigentes; la licencia Fundador eShok se cotiza directamente.');
+        ? '✦ Promoción válida hasta el 31 de enero de 2027. A partir del 1 de febrero aplican los precios normales. La licencia Fundador se cotiza por correo después de enero.'
+        : '✦ Promoción de enero concluida. Los precios mostrados son los normales vigentes. La licencia Fundador requiere una propuesta personalizada por correo.');
   }
 
   const modal = document.getElementById('planModal');
@@ -226,16 +208,29 @@
       ? 'Precios en pesos mexicanos. La promoción termina el 31 de enero de 2027.'
       : 'Precios en pesos mexicanos. La promoción de enero terminó; consulta las condiciones vigentes.';
     const message = 'Hola, me interesa la licencia ' + plan.name + ' de eShokFix.';
-    if (config.whatsappNumber) {
+    if (plan.key === 'lifetime' && !promoVisible) {
+      modalAction.textContent = 'Solicitar propuesta por correo ↗';
+      if (config.contactEmail) {
+        modalAction.href = 'mailto:' + config.contactEmail + '?subject=' + encodeURIComponent('Propuesta de licencia Fundador eShok');
+      } else {
+        modalAction.href = '#contacto';
+      }
+      modalAction.removeAttribute('target');
+      modalAction.removeAttribute('rel');
+    } else if (config.whatsappNumber) {
       modalAction.href = 'https://wa.me/' + String(config.whatsappNumber).replace(/\D/g, '') + '?text=' + encodeURIComponent(message);
       modalAction.target = '_blank';
       modalAction.rel = 'noopener noreferrer';
+      modalAction.textContent = 'Consultar esta licencia ↗';
     } else if (config.contactEmail) {
       modalAction.href = 'mailto:' + config.contactEmail + '?subject=' + encodeURIComponent('Información sobre ' + plan.name + ' de eShokFix');
       modalAction.removeAttribute('target');
+      modalAction.textContent = 'Consultar esta licencia ↗';
     } else {
       modalAction.href = '#contacto';
       modalAction.removeAttribute('target');
+      modalAction.removeAttribute('rel');
+      modalAction.textContent = 'Consultar esta licencia ↗';
     }
     modal.hidden = false;
     document.body.classList.add('modal-open');
