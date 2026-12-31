@@ -48,3 +48,39 @@
  .license-card>p{min-height:0;font-size:15px}
  .license-card li{font-size:14px}
 }
+
+/* Acabados metálicos y jerarquía clara para las tarjetas de licencia. */
+.semiannual{--tone:#aeb6c1;--tone-dark:#4d5968;--tone-soft:#e1e6ec;background:linear-gradient(145deg,#f3f5f7 0%,#d9dfe6 38%,#f9fafb 68%,#dfe4ea 100%);border-color:#aab4c0;box-shadow:0 15px 38px rgba(76,88,104,.18),inset 0 1px 0 #ffffff}
+.semiannual .license-tag{background:linear-gradient(145deg,#f8fafc,#d9dfe6);border-color:#aeb8c4;color:#4d5968}
+.semiannual .license-symbol{color:#596779;text-shadow:0 1px 5px #77869a66}
+.lifetime{--tone:#7293bb;--tone-dark:#294b72;--tone-soft:#d9e7f7;background:linear-gradient(145deg,#e9f2fc 0%,#d3e3f5 42%,#f8fbff 72%,#d9e8f7 100%);border:1px solid #88a9cf;box-shadow:0 15px 38px rgba(54,91,136,.19),inset 0 1px 0 #ffffff}
+.lifetime:after{border-color:#8caed2!important}
+.lifetime .license-tag{background:linear-gradient(145deg,#f5faff,#d7e7f8);border-color:#8facd0;color:#315579}
+.lifetime .license-symbol{color:#365b83;text-shadow:0 1px 7px #6f91ba66}
+.price-topline{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:19px}
+.price-kicker{font-size:9px;letter-spacing:.055em;font-weight:900;color:var(--tone-dark);line-height:1.2}
+.promo-badge{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;padding:4px 7px;border-radius:999px;background:var(--tone-dark);color:#fff;font-size:9px;font-weight:900;letter-spacing:.03em;box-shadow:0 3px 8px color-mix(in srgb,var(--tone-dark) 24%,transparent)}
+.price-current{margin-top:7px;gap:6px}
+.price-current strong{font-size:clamp(27px,2vw,34px);line-height:1.08;color:var(--tone-dark);text-shadow:0 1px 0 #ffffff88}
+.price-current small{font-size:11px;color:#494354;font-weight:800}
+.price-regular{color:#4e4858;font-size:10.5px;font-weight:600}
+.price-regular del{color:#655d6d;font-size:12px}
+.founder-quote-note{line-height:1.35;color:#315579;font-size:10px;font-weight:800}
+.license-saving{display:flex;flex-direction:column;gap:2px;margin:7px 0;padding:7px 9px;border-radius:10px;border:1px solid color-mix(in srgb,var(--tone) 44%,white);background:color-mix(in srgb,var(--tone-soft) 66%,white)}
+.license-saving strong{font-size:10px;line-height:1.2;font-weight:900;color:var(--tone-dark);letter-spacing:.035em}
+.license-saving span{font-size:10px;line-height:1.25;color:#50495a;font-weight:600}
+.license-card>p{color:#40394a}
+.license-card li{color:#373241}
+.firefly{position:absolute;left:var(--x);top:var(--y);right:auto;bottom:auto;width:var(--size);height:var(--size);z-index:4;border-radius:50%;background:#fff;opacity:0;pointer-events:none;box-shadow:0 0 5px 2px var(--tone),0 0 13px 4px color-mix(in srgb,var(--tone) 58%,transparent);animation:fireflyLife var(--duration) var(--delay) ease-in-out infinite;will-change:transform,opacity}
+@keyframes fireflyLife{
+  0%,100%{opacity:0;transform:translate3d(0,7px,0) scale(.25)}
+  12%{opacity:0;transform:translate3d(0,7px,0) scale(.25)}
+  22%{opacity:.48;transform:translate3d(var(--dx),var(--dy),0) scale(.72)}
+  38%{opacity:1;transform:translate3d(calc(var(--dx)*1.45),calc(var(--dy)*1.45),0) scale(1.2)}
+  52%{opacity:.72;transform:translate3d(calc(var(--dx)*1.8),calc(var(--dy)*1.8),0) scale(.95)}
+  68%{opacity:.3;transform:translate3d(calc(var(--dx)*2.1),calc(var(--dy)*2.1),0) scale(.65)}
+  82%{opacity:0;transform:translate3d(calc(var(--dx)*2.4),calc(var(--dy)*2.4),0) scale(.3)}
+}
+.license-card:hover .firefly{filter:brightness(1.28)}
+@media(prefers-reduced-motion:reduce){.firefly{animation:none;opacity:.25}}
+@media(max-width:1120px){.license-card{min-height:455px}}
