@@ -12,3 +12,8 @@
  .license-card li{font-size:14.5px}
  .strip-grid small,.float-note small{font-size:11.5px}
 }
+
+/* Descargas directas dentro de las tarjetas de producto. */
+.eco-card>a.eco-download{display:inline-flex;align-items:center;justify-content:center;width:max-content;max-width:100%;margin-top:14px;padding:11px 15px;border:1px solid #d9cdea;border-radius:999px;background:#fff;color:#5d409b;font-size:14px;font-weight:900;line-height:1.2}
+.eco-card>a.eco-download:hover{background:#f4effb;border-color:#bda7e0}
+.eco-card>a.eco-download[aria-disabled="true"]{opacity:.62;cursor:not-allowed}
