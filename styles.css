@@ -101,3 +101,22 @@
 .license-card:hover .firefly{filter:brightness(1.28);animation-duration:var(--duration)}
 @media(max-width:1120px){.license-card{padding:17px 16px 13px}}
 @media(max-width:560px){.license-card{padding:22px 20px 16px}.license-card>p{min-height:0;margin:9px 0}}
+
+/* Galería de capturas reales de eShokFix. */
+.brand-logo{display:block;width:clamp(145px,16vw,205px);height:auto;max-height:64px;object-fit:contain}
+.footer-brand .brand-logo{width:190px;max-height:82px}
+.real-app-section{background:linear-gradient(180deg,#fbfaff 0%,#f3effb 100%)}
+.real-app-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;align-items:stretch}
+.real-app-card{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1fr);gap:22px;align-items:center;padding:22px;border:1px solid #e2ddeb;border-radius:24px;background:rgba(255,255,255,.9);box-shadow:0 12px 32px rgba(45,34,70,.07);overflow:hidden}
+.real-app-card-featured{grid-column:span 2;grid-template-columns:minmax(220px,.72fr) minmax(0,1fr)}
+.real-app-media{display:flex;justify-content:center;align-items:center;min-width:0;max-height:510px;overflow:hidden;border-radius:18px;background:linear-gradient(145deg,#f5f1fc,#ebe5f6);padding:10px}
+.real-app-media img{display:block;width:100%;height:100%;max-height:490px;object-fit:contain;object-position:center;border-radius:12px}
+.real-app-copy{min-width:0}
+.real-app-number{display:inline-block;margin-bottom:9px;color:#6c4ab6;font-size:11px;font-weight:900;letter-spacing:.12em}
+.real-app-copy h3{margin:0 0 9px;color:#272333;font-family:Manrope,sans-serif;font-size:clamp(19px,2vw,25px);line-height:1.2}
+.real-app-copy p{margin:0 0 14px;color:#655f70;font-size:14px;line-height:1.6}
+.real-app-copy ol{display:grid;gap:10px;margin:0;padding-left:22px;color:#615a6c;font-size:13px;line-height:1.5}
+.real-app-copy li::marker{color:#6c4ab6;font-weight:900}
+.real-app-copy li b{color:#332b42}
+@media(max-width:900px){.real-app-grid{grid-template-columns:1fr}.real-app-card,.real-app-card-featured{grid-column:auto;grid-template-columns:minmax(0,.72fr) minmax(0,1fr)}}
+@media(max-width:620px){.real-app-card,.real-app-card-featured{grid-template-columns:1fr;gap:14px;padding:16px;border-radius:19px}.real-app-media{max-height:440px}.real-app-media img{max-height:420px;width:auto;max-width:100%}.real-app-copy h3{font-size:21px}.real-app-copy ol{font-size:13px}.brand-logo{width:148px;max-height:48px}}
