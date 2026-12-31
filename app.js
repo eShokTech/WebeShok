@@ -72,102 +72,56 @@
   const promoVisible = promoState !== 'ended';
 
   const plans = [
-    {
-      key:'monthly',tone:'monthly',symbol:'◈',tag:'LILA',name:'Mensual',duration:'1',unit:'mes',
-      promo:'$99',promoUnit:'/ mes',regular:'$119',regularUnit:'/ mes',
-      summary:'eShokFix y Debloater durante 1 mes.',
-      bullets:[
-        'eShokFix completo para tu taller.',
-        'Debloater incluido el mismo mes.',
-        'Nuevos módulos y apps incluidos.',
-        'Adaptaciones con costo adicional.'
-      ],
-      details:[
-        'Acceso durante 1 mes a eShokFix completo: órdenes, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
-        'eShok Debloater incluido durante el mismo mes, sin contratar otra licencia.',
-        'Nuevos módulos y aplicaciones eShok incluidos mientras tu licencia esté activa.',
-        'Las adaptaciones y cambios personalizados para tu negocio tienen costo adicional.',
-        'Promoción de enero: $99 por mes. Precio normal: $119 por mes.'
-      ],
-      status:'VIGENCIA MENSUAL'
-    },
-    {
-      key:'semiannual',tone:'semiannual',symbol:'◇',tag:'PLATA',name:'Semestral',duration:'6',unit:'meses',
-      promo:'$299',promoUnit:'/ 6 meses',regular:'$599',regularUnit:'/ 6 meses',
-      summary:'Seis meses de acceso a todo el ecosistema eShok.',
-      bullets:[
-        'eShokFix completo durante 6 meses.',
-        'Debloater incluido por 6 meses.',
-        'Nuevos módulos y apps incluidos.',
-        'Adaptaciones con costo adicional.'
-      ],
-      details:[
-        'Acceso durante 6 meses a eShokFix completo: órdenes, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
-        'eShok Debloater incluido durante los mismos 6 meses, sin contratar otra licencia.',
-        'Nuevos módulos y aplicaciones eShok incluidos mientras tu licencia esté activa.',
-        'Las adaptaciones y cambios personalizados para tu negocio tienen costo adicional.',
-        'Promoción de enero: $299 por 6 meses. Precio normal: $599 por 6 meses.'
-      ],
-      status:'VIGENCIA DE 6 MESES'
-    },
-    {
-      key:'annual',tone:'annual',symbol:'✦',tag:'ORO',name:'Anual',duration:'1',unit:'año',
-      promo:'$999',promoUnit:'/ año',regular:'$1,199',regularUnit:'/ año',
-      summary:'Un año completo con personalizaciones incluidas.',
-      bullets:[
-        'eShokFix y Debloater durante 12 meses.',
-        'Nuevos módulos y apps incluidos.',
-        'Cambios adaptados a tu negocio sin costo.',
-        'Actualizaciones incluidas durante la vigencia.'
-      ],
-      details:[
-        'Acceso durante 12 meses a eShokFix completo: órdenes, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
-        'eShok Debloater incluido durante los mismos 12 meses.',
-        'Nuevos módulos y aplicaciones eShok incluidos durante tu vigencia.',
-        'Puedes solicitar cambios y adaptaciones directas en tu aplicación para ajustarla a tu negocio, sin cargos adicionales.',
-        'Promoción de enero: $999 por 1 año. Precio normal: $1,199 por 1 año.'
-      ],
-      status:'VIGENCIA ANUAL'
-    },
-    {
-      key:'lifetime',tone:'lifetime',symbol:'❖',tag:'FUNDADOR',name:'Fundador',duration:'∞',unit:'permanente',
-      promo:'$2,999',promoUnit:'pago único',regular:'Cotización por correo',regularUnit:'',
-      summary:'Acceso permanente y cambios personalizados sin costo.',
-      bullets:[
-        'Licencia permanente de eShokFix.',
-        'Debloater y nuevas apps incluidos.',
-        'Cambios adaptados a tu negocio sin costo.',
-        'Después de enero: propuesta por correo.'
-      ],
-      details:[
-        'Licencia permanente de eShokFix, sin fecha de vencimiento.',
-        'eShok Debloater y las nuevas aplicaciones del ecosistema eShok también quedan incluidos permanentemente.',
-        'Puedes solicitar cambios y adaptaciones directas en tu aplicación para ajustarla a tu negocio, sin cargos adicionales.',
-        'Durante enero de 2027: $2,999, pago único. Después del 31 de enero, la licencia Fundador queda sujeta a cotización y propuesta personalizada por correo.'
-      ],
-      status:'FUNDADOR · PERMANENTE',founder:true
-    }
+    {key:'monthly',tone:'monthly',symbol:'◈',tag:'LILA',name:'Mensual',duration:'1',unit:'mes',durationMonths:1,promo:'$99',promoUnit:'/ mes',promoValue:99,regular:'$119',regularUnit:'/ mes',regularValue:119,summary:'Todo eShokFix y Debloater por 1 mes.',bullets:['eShokFix completo para tu taller.','Debloater incluido el mismo mes.','Nuevos módulos y apps incluidos.','Adaptaciones con costo adicional.'],details:['Acceso durante 1 mes a eShokFix completo: órdenes, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.','eShok Debloater incluido durante el mismo mes, sin contratar otra licencia.','Nuevos módulos y aplicaciones eShok incluidos mientras tu licencia esté activa.','Las adaptaciones y cambios personalizados para tu negocio tienen costo adicional.','Promoción de enero: $99 por mes. Precio normal: $119 por mes.'],status:'VIGENCIA MENSUAL'},
+    {key:'semiannual',tone:'semiannual',symbol:'◇',tag:'PLATA',name:'Semestral',duration:'6',unit:'meses',durationMonths:6,promo:'$299',promoUnit:'/ 6 meses',promoValue:299,regular:'$599',regularUnit:'/ 6 meses',regularValue:599,summary:'Seis meses de eShokFix y todo el ecosistema.',bullets:['eShokFix completo durante 6 meses.','Debloater incluido por 6 meses.','Nuevos módulos y apps incluidos.','Adaptaciones con costo adicional.'],details:['Acceso durante 6 meses a eShokFix completo: órdenes, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.','eShok Debloater incluido durante los mismos 6 meses, sin contratar otra licencia.','Nuevos módulos y aplicaciones eShok incluidos mientras tu licencia esté activa.','Las adaptaciones y cambios personalizados para tu negocio tienen costo adicional.','Promoción de enero: $299 por 6 meses. Precio normal: $599 por 6 meses.'],status:'VIGENCIA DE 6 MESES'},
+    {key:'annual',tone:'annual',symbol:'✦',tag:'ORO',name:'Anual',duration:'1',unit:'año',durationMonths:12,promo:'$999',promoUnit:'/ año',promoValue:999,regular:'$1,199',regularUnit:'/ año',regularValue:1199,summary:'Un año completo con personalizaciones incluidas.',bullets:['eShokFix y Debloater por 12 meses.','Nuevos módulos y apps incluidos.','Cambios para tu negocio sin costo.','Actualizaciones durante tu vigencia.'],details:['Acceso durante 12 meses a eShokFix completo: órdenes, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.','eShok Debloater incluido durante los mismos 12 meses.','Nuevos módulos y aplicaciones eShok incluidos durante tu vigencia.','Puedes solicitar cambios y adaptaciones directas en tu aplicación para ajustarla a tu negocio, sin cargos adicionales.','Promoción de enero: $999 por 1 año. Precio normal: $1,199 por 1 año.'],status:'VIGENCIA ANUAL'},
+    {key:'lifetime',tone:'lifetime',symbol:'⚜',tag:'FUNDADOR',name:'Fundador',duration:'∞',unit:'permanente',promo:'$2,999',promoUnit:'pago único',regular:'Cotización por correo',regularUnit:'',summary:'Acceso permanente y personalizaciones incluidas.',bullets:['eShokFix permanente.','Debloater y futuras apps incluidos.','Cambios para tu negocio sin costo.','Después de enero: propuesta por correo.'],details:['Licencia permanente de eShokFix, sin fecha de vencimiento.','eShok Debloater y las nuevas aplicaciones del ecosistema eShok también quedan incluidos permanentemente.','Puedes solicitar cambios y adaptaciones directas en tu aplicación para ajustarla a tu negocio, sin cargos adicionales.','Durante enero de 2027: $2,999, pago único. Después del 31 de enero, la licencia Fundador queda sujeta a cotización y propuesta personalizada por correo.'],status:'FUNDADOR · PERMANENTE',founder:true}
   ];
 
-  const promoLabel = promoState === 'upcoming' ? 'INICIA 1 ENERO 2027' : (promoState === 'active' ? 'PROMOCIÓN ENERO 2027' : 'PRECIO REGULAR');
+  const promoLabel = promoState === 'upcoming' ? 'INICIA 1 ENERO 2027' : (promoState === 'active' ? 'PROMOCIÓN HASTA 31 ENE' : 'PRECIO NORMAL');
+  const fireflySeeds = [
+    [12,14,4,13,-1.2,7,-12],[32,20,3,17,-8,-8,-9],[55,12,4,15,-4,10,-14],[78,18,3,19,-13,-7,-10],
+    [88,35,4,12,-6,8,-8],[18,43,3,16,-11,9,-13],[43,38,4,20,-3,-9,-7],[66,48,3,14,-15,8,-12],
+    [10,66,3,18,-7,7,-9],[31,76,4,11,-2,-8,-15],[53,67,3,21,-17,9,-10],[82,73,4,16,-10,-7,-11],
+    [93,56,3,22,-5,8,-14],[23,91,3,14,-19,-8,-8],[70,88,4,18,-14,9,-12],[47,91,3,23,-9,-7,-10]
+  ];
 
-  function cardMarkup(plan) {
+  function cardMarkup(plan, cardIndex) {
     const duration = plan.unit ? plan.duration + ' <small>' + plan.unit + '</small>' : plan.duration;
     const price = promoVisible ? plan.promo : (plan.key === 'lifetime' ? 'Cotización por correo' : plan.regular);
     const unit = promoVisible ? plan.promoUnit : (plan.key === 'lifetime' ? '' : plan.regularUnit);
-    const regular = promoVisible
-      ? (plan.key === 'lifetime'
-        ? '<div class="price-regular"><span>Después de enero: cotización por correo</span></div>'
-        : '<div class="price-regular"><del>' + plan.regular + '</del><span>precio normal</span></div>')
-      : '<div class="price-regular"><span>' + (plan.key === 'lifetime' ? 'Solicita tu propuesta personalizada' : 'Precio normal vigente') + '</span></div>';
-    const founder = '';
+    const regular = promoVisible && plan.regularValue
+      ? '<div class="price-regular"><del>' + plan.regular + '</del><span>precio normal</span></div>'
+      : (plan.key === 'lifetime' ? '<div class="price-regular founder-quote-note">Después de enero: cotización por correo</div>' : '<div class="price-regular"><span>Precio normal vigente</span></div>');
+    const discountPercent = plan.regularValue ? Math.round(((plan.regularValue - plan.promoValue) / plan.regularValue) * 100) : 0;
+    const discountBadge = promoVisible ? '<span class="promo-badge">' + (plan.key === 'lifetime' ? 'SOLO ENERO' : discountPercent + '% DTO.') + '</span>' : '';
+    let savingLabel = '';
+    let savingText = '';
+    if (plan.key === 'lifetime') {
+      savingLabel = promoVisible ? 'PRECIO FUNDADOR DE LANZAMIENTO' : 'ACCESO PERMANENTE';
+      savingText = promoVisible ? 'Pago único · sin renovaciones' : 'Sin renovaciones ni pagos mensuales';
+    } else if (plan.durationMonths === 1) {
+      savingLabel = promoVisible ? 'AHORRAS $20' : 'PLAN FLEXIBLE';
+      savingText = promoVisible ? 'vs. precio normal de $119' : 'Paga mes a mes, sin plazo forzoso';
+    } else {
+      const monthlyTotal = 119 * plan.durationMonths;
+      const currentPrice = promoVisible ? plan.promoValue : plan.regularValue;
+      const saving = monthlyTotal - currentPrice;
+      savingLabel = saving > 0 ? 'AHORRAS $' + saving.toLocaleString('es-MX') : 'PRECIO POR PERIODO';
+      savingText = 'vs. pagar ' + plan.durationMonths + ' mensualidades de $119';
+    }
+    const savingMarkup = '<div class="license-saving"><strong>' + savingLabel + '</strong><span>' + savingText + '</span></div>';
     const items = plan.bullets.map((item) => '<li>' + item + '</li>').join('');
+    const fireflies = fireflySeeds.map((fly, index) => {
+      const delay = fly[4] - (cardIndex * 1.7) - (index * 0.37);
+      return '<span class="firefly" aria-hidden="true" style="--x:' + fly[0] + '%;--y:' + fly[1] + '%;--size:' + fly[2] + 'px;--duration:' + fly[3] + 's;--delay:' + delay.toFixed(2) + 's;--dx:' + fly[5] + 'px;--dy:' + fly[6] + 'px"></span>';
+    }).join('');
     return '<article class="license-card ' + plan.tone + '">' +
-      '<div class="license-shine"></div><span class="firefly ff-a"></span><span class="firefly ff-b"></span><span class="firefly ff-c"></span>' +
+      '<div class="license-shine"></div>' + fireflies +
       '<div class="license-top"><span class="license-symbol">' + plan.symbol + '</span><span class="license-tag">' + plan.tag + '</span></div>' +
       '<div class="license-name">' + plan.name + '</div><div class="license-duration">' + duration + '</div>' +
-      '<div class="license-price"><div class="price-kicker">' + promoLabel + '</div><div class="price-current"><strong>' + price + '</strong>' + (unit ? '<small>' + unit + '</small>' : '') + '</div>' + regular + '</div>' + founder +
-      '<p>' + plan.summary + '</p><div class="license-divider"></div><ul>' + items + '</ul>' +
+      '<div class="license-price"><div class="price-topline"><div class="price-kicker">' + promoLabel + '</div>' + discountBadge + '</div><div class="price-current"><strong>' + price + '</strong>' + (unit ? '<small>' + unit + '</small>' : '') + '</div>' + regular + '</div>' +
+      savingMarkup + '<p>' + plan.summary + '</p><div class="license-divider"></div><ul>' + items + '</ul>' +
       '<button class="license-more" type="button" data-plan="' + plan.key + '">Ver condiciones <span>↗</span></button>' +
       '<div class="license-status"><i></i>' + plan.status + '</div></article>';
   }
