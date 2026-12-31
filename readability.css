@@ -17,3 +17,13 @@
 .eco-card>a.eco-download{display:inline-flex;align-items:center;justify-content:center;width:max-content;max-width:100%;margin-top:14px;padding:11px 15px;border:1px solid #d9cdea;border-radius:999px;background:#fff;color:#5d409b;font-size:14px;font-weight:900;line-height:1.2}
 .eco-card>a.eco-download:hover{background:#f4effb;border-color:#bda7e0}
 .eco-card>a.eco-download[aria-disabled="true"]{opacity:.62;cursor:not-allowed}
+
+/* Más contraste y lectura cómoda dentro de las tarjetas de licencia. */
+.license-card>p{font-size:14px;line-height:1.5;min-height:42px;color:#40394a;font-weight:500}
+.license-card li{font-size:13.5px;line-height:1.48;color:#373241;font-weight:500}
+.license-status{color:var(--tone-dark);font-weight:900}
+.price-kicker{font-size:9px;color:var(--tone-dark);font-weight:900}
+.price-regular{color:#4e4858;font-weight:600}
+.license-saving strong{font-size:10px}
+.license-saving span{font-size:10px;line-height:1.25}
+@media(max-width:520px){.license-card>p{font-size:15px;line-height:1.55}.license-card li{font-size:14px;line-height:1.5}}
