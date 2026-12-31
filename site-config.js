@@ -1,12 +1,11 @@
 /**
- * Configuración pública del sitio eShok.
- *
- * downloadUrl debe apuntar directamente al archivo APK alojado en infraestructura eShok.
- * No uses una página de releases, listados de GitHub ni URLs que redirijan a terceros.
+ * Configuración pública para eShok alojado por App Manager.
+ * Las descargas son rutas directas del mismo sitio, en el puerto 8790.
+ * Los archivos se copian a DataDirectory\website\downloads.
  */
 window.ESHOK_SITE_CONFIG = {
-  downloadUrl: '',
-  debloaterUrl: '',
+  downloadUrl: '/downloads/eShokFix.apk',
+  debloaterUrl: '/downloads/eShokDebloater.exe',
   whatsappNumber: '',
   contactEmail: ''
 };
