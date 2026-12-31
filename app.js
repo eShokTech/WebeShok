@@ -27,6 +27,7 @@
       };
       if (isDirectPath) {
         link.href = value;
+        link.download = value.split('/').pop();
         link.setAttribute('aria-disabled', 'true');
         link.classList.add('download-unavailable');
         fetch(value, { method: 'HEAD', cache: 'no-store' })
