@@ -24,20 +24,39 @@ Promoción de inicio de año: del 1 al 31 de enero de 2027.
 
 Los importes se expresan en pesos mexicanos. `app.js` calcula la fecha en la zona horaria America/Monterrey. Antes del 1 de enero muestra la promoción como próxima; del 1 al 31 de enero la muestra activa; desde el 1 de febrero muestra las tarifas regulares.
 
-## Configurar descargas directas
+## Alojamiento desde eShok App Manager
 
-Edita `site-config.js`:
+El sitio se publica desde la PC donde corre eShok App Manager. El servicio mantiene un servidor estático independiente en el puerto TCP **8790**:
 
-```js
-window.ESHOK_SITE_CONFIG = {
-  downloadUrl: 'https://TU-DOMINIO-ESHOK/descargas/eShokFix.apk',
-  debloaterUrl: 'https://TU-DOMINIO-ESHOK/descargas/eShokDebloater.exe',
-  whatsappNumber: '52XXXXXXXXXX',
-  contactEmail: 'ventas@tudominio.com'
-};
+- App Manager API: `127.0.0.1:8787` (privada).
+- Gateway restringido: `127.0.0.1:8788`.
+- Sitio promocional: `http://localhost:8790/` o `http://IP-DE-LA-PC:8790/` desde la red local.
+
+Para desplegar la última versión de este repositorio en la PC servidor, abre PowerShell como administrador dentro del repositorio local de eShok App Manager y ejecuta:
+
+```powershell
+.\scripts\actualizar_web_eshok.ps1
 ```
 
-Las URLs de descarga deben ser enlaces directos a los archivos, alojados en el dominio/infraestructura oficial de eShok. No apuntar a páginas de releases de GitHub ni a enlaces que redirijan a ellas. Mientras el URL esté vacío, la descarga queda desactivada y el sitio lo indica al visitante. No se ha inventado una dirección de descarga porque el alojamiento final debe ser proporcionado por eShok.
+El actualizador normal de App Manager también descarga y publica el sitio. El despliegue conserva la carpeta `website\downloads` aunque actualices los archivos de la página.
+
+## Descargas directas
+
+Los botones usan rutas directas del mismo servidor, configuradas en `site-config.js`:
+
+- `/downloads/eShokFix.apk`
+- `/downloads/eShokDebloater.exe`
+
+Copia los instaladores oficiales en:
+
+```text
+<DataDirectory>\website\downloads\eShokFix.apk
+<DataDirectory>\website\downloads\eShokDebloater.exe
+```
+
+App Manager entrega esos archivos directamente desde el puerto 8790. La página no envía al comprador a una lista de publicaciones, página de releases ni redirección de GitHub. Si el archivo todavía no existe, el botón queda desactivado y explica que falta publicar el instalador.
+
+El firewall permite el puerto 8790 únicamente en el perfil de red privada y desde la subred local. Esta configuración da acceso a los equipos de la misma LAN; para acceso público desde Internet se configura después un dominio/proxy/túnel hacia el puerto 8790. Los puertos administrativos 8787 y 8788 no se deben publicar.
 
 ## Ejecutar localmente
 
