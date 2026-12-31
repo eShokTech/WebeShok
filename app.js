@@ -27,11 +27,16 @@
       };
       if (isDirectPath) {
         link.href = value;
-        link.removeAttribute('aria-disabled');
-        link.classList.remove('download-unavailable');
+        link.setAttribute('aria-disabled', 'true');
+        link.classList.add('download-unavailable');
         fetch(value, { method: 'HEAD', cache: 'no-store' })
           .then((response) => {
-            if (!response.ok) disable();
+            if (response.ok) {
+              link.removeAttribute('aria-disabled');
+              link.classList.remove('download-unavailable');
+            } else {
+              disable();
+            }
           })
           .catch(disable);
         link.addEventListener('click', (event) => {
