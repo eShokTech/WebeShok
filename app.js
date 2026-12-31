@@ -14,17 +14,36 @@
 
   function bindDownload(selector, url, noun) {
     document.querySelectorAll(selector).forEach((link) => {
-      if (typeof url === 'string' && /^https?:\/\/\S+$/i.test(url.trim())) {
-        link.href = url.trim();
-        link.removeAttribute('aria-disabled');
-        link.classList.remove('download-unavailable');
-      } else {
+      const value = typeof url === 'string' ? url.trim() : '';
+      const isDirectPath = /^\\/downloads\\/[A-Za-z0-9._-]+$/.test(value);
+      const isDirectUrl = /^https?:\\/\\/\\S+$/i.test(value);
+      const disable = () => {
         link.href = '#descargas';
         link.setAttribute('aria-disabled', 'true');
         link.classList.add('download-unavailable');
+      };
+      if (isDirectPath || isDirectUrl) {
+        link.href = value;
+        link.removeAttribute('aria-disabled');
+        link.classList.remove('download-unavailable');
+        if (isDirectPath) {
+          fetch(value, { method: 'HEAD', cache: 'no-store' })
+            .then((response) => {
+              if (!response.ok) disable();
+            })
+            .catch(disable);
+        }
+        link.addEventListener('click', (event) => {
+          if (link.getAttribute('aria-disabled') === 'true') {
+            event.preventDefault();
+            showToast('El instalador de ' + noun + ' todavía no está colocado en la carpeta de descargas de App Manager.');
+          }
+        });
+      } else {
+        disable();
         link.addEventListener('click', (event) => {
           event.preventDefault();
-          showToast('La descarga directa de ' + noun + ' se habilitará al conectar el archivo alojado en el dominio oficial de eShok.');
+          showToast('La descarga directa de ' + noun + ' aún no está configurada.');
         });
       }
     });
