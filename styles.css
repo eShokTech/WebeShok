@@ -120,3 +120,22 @@
 .real-app-copy li b{color:#332b42}
 @media(max-width:900px){.real-app-grid{grid-template-columns:1fr}.real-app-card,.real-app-card-featured{grid-column:auto;grid-template-columns:minmax(0,.72fr) minmax(0,1fr)}}
 @media(max-width:620px){.real-app-card,.real-app-card-featured{grid-template-columns:1fr;gap:14px;padding:16px;border-radius:19px}.real-app-media{max-height:440px}.real-app-media img{max-height:420px;width:auto;max-width:100%}.real-app-copy h3{font-size:21px}.real-app-copy ol{font-size:13px}.brand-logo{width:148px;max-height:48px}}
+
+/* Capturas reales dentro de mockups de teléfono. La galería conserva el diseño original de la landing. */
+.header-brand-logo{width:158px;height:58px;max-height:58px;object-fit:contain;object-position:left center}
+.phone-screen-real{padding:0!important;background:#fff!important;overflow:hidden}
+.phone-screen-real>img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:27px}
+.app-showcase-section{background:linear-gradient(180deg,#fbfaff 0%,#f3effb 100%);overflow:hidden}
+.app-showcase-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 22px;align-items:start}
+.app-showcase-card{min-width:0;display:flex;flex-direction:column;align-items:center;text-align:center;padding:20px 18px 22px;border:1px solid #e7e0f0;border-radius:24px;background:rgba(255,255,255,.82);box-shadow:0 12px 34px rgba(45,34,70,.06);transition:transform .28s,box-shadow .28s}
+.app-showcase-card:hover{transform:translateY(-5px);box-shadow:0 20px 42px rgba(45,34,70,.11)}
+.app-showcase-phone{width:min(100%,205px);aspect-ratio:330/673;position:relative;padding:7px;border:6px solid #29252f;border-radius:30px;background:#29252f;box-shadow:0 15px 32px rgba(37,27,52,.2);overflow:hidden}
+.app-showcase-phone:after{content:"";position:absolute;inset:5px;border:1px solid rgba(255,255,255,.2);border-radius:22px;pointer-events:none}
+.app-showcase-phone img{display:block;width:100%;height:100%;object-fit:cover;object-position:top center;border-radius:20px;background:#f8f7fb}
+.app-phone-camera{position:absolute;z-index:2;top:7px;left:50%;transform:translateX(-50%);width:48px;height:10px;border-radius:0 0 8px 8px;background:#29252f;pointer-events:none}
+.app-showcase-copy{max-width:300px;padding-top:17px}
+.app-showcase-copy>span{font-size:10px;font-weight:900;letter-spacing:.13em;color:#7654b5}
+.app-showcase-copy h3{font:800 19px/1.25 Manrope,sans-serif;color:#292333;margin:7px 0 6px}
+.app-showcase-copy p{font-size:13px;line-height:1.55;color:#716a7b;margin:0}
+@media(max-width:900px){.app-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}.app-showcase-phone{width:min(100%,190px)}}
+@media(max-width:560px){.header-brand-logo{width:132px;height:48px;max-height:48px}.app-showcase-section{padding:65px 0}.app-showcase-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.app-showcase-card{padding:12px 8px 15px;border-radius:17px}.app-showcase-phone{width:100%;max-width:155px;padding:5px;border-width:4px;border-radius:23px}.app-showcase-phone img{border-radius:16px}.app-phone-camera{top:5px;width:36px;height:7px}.app-showcase-copy{padding-top:11px}.app-showcase-copy>span{font-size:8px}.app-showcase-copy h3{font-size:15px}.app-showcase-copy p{font-size:11px;line-height:1.45}}
