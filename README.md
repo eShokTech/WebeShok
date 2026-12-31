@@ -26,11 +26,11 @@ Los importes se expresan en pesos mexicanos. `app.js` calcula la fecha en la zon
 
 ## Alojamiento desde eShok App Manager
 
-El sitio se publica desde la PC donde corre eShok App Manager. El servicio mantiene un servidor estático independiente en el puerto TCP **8790**:
+El sitio se publica desde la PC donde corre eShok App Manager. El servicio mantiene un servidor estático independiente en el puerto TCP **8791**:
 
 - App Manager API: `127.0.0.1:8787` (privada).
 - Gateway restringido: `127.0.0.1:8788`.
-- Sitio promocional: `http://localhost:8790/` o `http://IP-DE-LA-PC:8790/` desde la red local.
+- Sitio promocional: `http://localhost:8791/` o `http://IP-DE-LA-PC:8791/` desde la red local.
 
 Para desplegar la última versión de este repositorio en la PC servidor, abre PowerShell como administrador dentro del repositorio local de eShok App Manager y ejecuta:
 
@@ -53,9 +53,9 @@ App Manager sincroniza el APK estable firmado de eShokFix durante el despliegue 
 <DataDirectory>\website\downloads\eShokDebloater.exe
 ```
 
-App Manager entrega ambos archivos directamente desde el puerto 8790. La página no envía al comprador a una lista de publicaciones, página de releases ni redirección de GitHub. Si alguno de los archivos todavía no existe, su botón queda desactivado y explica que falta publicar el instalador.
+App Manager entrega ambos archivos directamente desde el puerto 8791. La página no envía al comprador a una lista de publicaciones, página de releases ni redirección de GitHub. Si alguno de los archivos todavía no existe, su botón queda desactivado y explica que falta publicar el instalador.
 
-El firewall permite el puerto 8790 únicamente desde la subred local (`LocalSubnet`), independientemente del perfil de red. Esta configuración da acceso a los equipos de la misma LAN; para acceso público desde Internet se configura después un dominio/proxy/túnel hacia el puerto 8790. Los puertos administrativos 8787 y 8788 no se deben publicar.
+El firewall permite el puerto 8791 únicamente desde la subred local (`LocalSubnet`), independientemente del perfil de red. Esta configuración da acceso a los equipos de la misma LAN; para acceso público desde Internet se configura después un dominio/proxy/túnel hacia el puerto 8791. Los puertos administrativos 8787 y 8788 no se deben publicar.
 
 ## Ejecutar localmente
 
