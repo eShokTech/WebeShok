@@ -55,7 +55,7 @@ App Manager sincroniza el APK estable firmado de eShokFix durante el despliegue 
 
 App Manager entrega ambos archivos directamente desde el puerto 8790. La página no envía al comprador a una lista de publicaciones, página de releases ni redirección de GitHub. Si alguno de los archivos todavía no existe, su botón queda desactivado y explica que falta publicar el instalador.
 
-El firewall permite el puerto 8790 únicamente en el perfil de red privada y desde la subred local. Esta configuración da acceso a los equipos de la misma LAN; para acceso público desde Internet se configura después un dominio/proxy/túnel hacia el puerto 8790. Los puertos administrativos 8787 y 8788 no se deben publicar.
+El firewall permite el puerto 8790 únicamente desde la subred local (`LocalSubnet`), independientemente del perfil de red. Esta configuración da acceso a los equipos de la misma LAN; para acceso público desde Internet se configura después un dominio/proxy/túnel hacia el puerto 8790. Los puertos administrativos 8787 y 8788 no se deben publicar.
 
 ## Ejecutar localmente
 
