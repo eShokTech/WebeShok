@@ -1,1 +1,73 @@
-<!-- eShok web initial commit -->
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#6c4ab6">
+  <meta name="description" content="eShokFix: organiza órdenes de servicio, clientes, inventario, refacciones, caja, ventas, garantías y reportes desde una sola aplicación.">
+  <title>eShokFix | El centro de operaciones de tu taller</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script defer src="site-config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="site-header" id="inicio">
+    <div class="container nav-wrap">
+      <a class="brand" href="#inicio" aria-label="eShokFix, inicio">
+        <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 40.5 13.5v21L24 44 7.5 34.5v-21L24 4Z"/><path d="M24 13v22M13 19.2l22 9.6M35 19.2l-22 9.6"/><circle cx="24" cy="24" r="5"/></svg></span>
+        <span class="brand-word">eShok<span>Fix</span><small>by eShok Tech</small></span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+      <nav class="main-nav" id="mainNav">
+        <a href="#producto">Producto</a><a href="#diferente">¿Por qué eShokFix?</a><a href="#licencias">Licencias</a><a href="#ecosistema">Ecosistema</a>
+        <a class="nav-cta" data-download-link href="https://github.com/eShokTech/eShokFixMobile/releaseslatest">Descargar APK <span>↗</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero section-pad">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="eyebrow-dot"></span> GESTIÓON INTELIGENTE PARA TALLERES</div>
+          <h1>Tu taller tiene mucho trabajo.<br><span>Que no tenga desorden.</span></h1>
+          <p class="hero-lead">Órdenes de servicio, clientes, inventario, refacciones, ventas e garantías. Todo conectado en una aplicación creada para quienes reparan y también administran.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" data-download-link href="https://github.com/eShokTech/eShokFixMobile/releases/latest"><span class="button-icon">�</span> Descargar eShokFix</a>
+            <a class="button button-ghost" href="#producto">Conocer la aplicación <span>↘</span></a>
+          </div>
+          <div class="hero-proof"><div class="proof-avatars"><span>e</span><span>F</span><span>+</span></div><p><strong>Una sola operación.</strong><br><span>Del mostrador al banco de reparación.</span></p></div>
+        </div>
+        <div class="hero-visual" aria-label="Vista ilustrativa del panel de eShokFix">
+          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
+          <div class="floating-chip chip-top"><span class="chip-icon violet">�1</span><span><b>Órdenes bajo control</b><small>Seguimiento por etapas</small></span><i class="live-dot"></i></div>
+          <div class="app-window">
+            <div class="app-topbar"><div class="mini-brand"><span class="mini-logo">e</span><b>eShok<span>Fix</span></b></div><div class="window-dots"><i></i><i></i><i></i></div>
+            <div class="app-body">
+              <aside class="mock-right"></aside>
+              <div class="mock-content">
+                <div class="mock-heading"><div><small>ESPACIO DE TRABAJO</small><h3>Resumen general</h3></div><div class="mock-date">Hoy <b>⌄</b></div></div>
+                <div class="metric-row"><div class="metric"><small>Órdenes activas</small><b>24</b><span class="metric-up">● En seguimiento</span></div><div class="metric"><small>Listas para entregar</small><b>08</b><span class="metric-soft">� Por cerrar</span></div></div>
+                <div class="mock-panel"><div class="panel-title"><b>Flujo de trabajo</b><small>Estado de las órdenes</small></div><div class="status-bars"><div><span>Registrado</span><i><em style="width:76%"></em></i><b>12</b></div><div><span>Diagnóstico</span><i><em style="width:48%"></em></i><b>07</b></div><div><span>En reparación</span><i><em style="width:62%"></em></i><b>09</b></div><div><span>Listo</span><i><em style="width:35%"></em></i><b>05</b></div></div></div>
+                <div class="mock-bottom"><div class="mini-order"><span class="mini-check">✓</span><span><b>Orden #0248</b><small>Samsung · En reparación</small></span><strong>›</strong></div><div class="mini-order"><span class="mini-check pale">$</span><span><b>Venta en caja</b><small>Mostrador · Registrada</small></span><strong>›</strong></div></div>
+              </div>
+            </div>
+          </div>
+          <div class="floating-chip chip-bottom"><span class="chip-icon mint">✓</span><span><b>Inventario conectado</b><small>Venta o refacción</small></span></div>
+          <div class="spark spark-1">✦</div><div class="spark spark-2">✧</div><div class="spark spark-3">✦</div>
+        </div>
+      </div>
+      <div class="container hero-foot"><span>DISEÑADO PARA_FOR EL JÁ DÍA TALLER</span><div class="foot-line"></div><span>REPARACIÓN · CAJA · INVENTARIO · CONTROL</span></div>
+    </section>
+
+    <section class="intro-strip"><div class="container strip-grid"><div><span class="strip-number">01</span><b>De la recepción</n><small>al diagnóstico</small></div><div><span class="strip-number">02</span><b>De la reparación</b><small>a la entrega</small></div><div><span class="strip-number">03</span><b>Del inventario</b><small>a la venta</small></div><div><span class="strip-number">04</span><b>De la operación</b><small>a tus reportes</small></div></div></section>
+
+    <section class="section section-pad" id="producto">
+      <div class="container">
+        <div class="section-heading center"><div class="eyebrow">CONOCE eShokFix</div><h2>Más que registrar reparaciones.<br><span>Administra todo el movimiento.</span></h2><p>eShokFix conecta las tareas que normalmente terminan repartidas entre libretas, hojas de cálculo y aplicaciones distintas.</p></div>
+        <div class="feature-grid">

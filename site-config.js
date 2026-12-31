@@ -1,1 +1,6 @@
-<!-- eShok web initial commit -->
+/** eShok web config */
+window.ESHOK_SITE_CONFIG = {
+  downloadUrl: "",
+  contactEmail: "",
+  whatsappNumber: ""
+};
