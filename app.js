@@ -15,24 +15,25 @@
   function bindDownload(selector, url, noun) {
     document.querySelectorAll(selector).forEach((link) => {
       const value = typeof url === 'string' ? url.trim() : '';
-      const isDirectPath = /^\\/downloads\\/[A-Za-z0-9._-]+$/.test(value);
-      const isDirectUrl = /^https?:\\/\\/\\S+$/i.test(value);
+      const isDirectPath =
+        value.startsWith('/downloads/') &&
+        !value.includes('..') &&
+        !value.includes('?') &&
+        !value.includes('#');
       const disable = () => {
         link.href = '#descargas';
         link.setAttribute('aria-disabled', 'true');
         link.classList.add('download-unavailable');
       };
-      if (isDirectPath || isDirectUrl) {
+      if (isDirectPath) {
         link.href = value;
         link.removeAttribute('aria-disabled');
         link.classList.remove('download-unavailable');
-        if (isDirectPath) {
-          fetch(value, { method: 'HEAD', cache: 'no-store' })
-            .then((response) => {
-              if (!response.ok) disable();
-            })
-            .catch(disable);
-        }
+        fetch(value, { method: 'HEAD', cache: 'no-store' })
+          .then((response) => {
+            if (!response.ok) disable();
+          })
+          .catch(disable);
         link.addEventListener('click', (event) => {
           if (link.getAttribute('aria-disabled') === 'true') {
             event.preventDefault();
