@@ -84,3 +84,20 @@
 .license-card:hover .firefly{filter:brightness(1.28)}
 @media(prefers-reduced-motion:reduce){.firefly{animation:none;opacity:.25}}
 @media(max-width:1120px){.license-card{min-height:455px}}
+
+/* Ajuste fino: espacio para descuentos y comparativos sin alargar las tarjetas. */
+.license-card{padding:15px 15px 12px}
+.license-name{margin-top:9px}
+.license-price{padding:8px 9px 7px;margin:7px 0 0}
+.price-current{margin-top:5px}
+.license-saving{margin:5px 0;padding:6px 8px;gap:2px}
+.license-saving strong{font-size:10px}
+.license-saving span{font-size:10px}
+.license-card>p{min-height:36px;margin:7px 0}
+.license-divider{margin-bottom:8px}
+.license-card ul{gap:5px}
+.license-more{padding:8px 0 6px}
+.license-status{padding-top:8px}
+.license-card:hover .firefly{filter:brightness(1.28);animation-duration:var(--duration)}
+@media(max-width:1120px){.license-card{padding:17px 16px 13px}}
+@media(max-width:560px){.license-card{padding:22px 20px 16px}.license-card>p{min-height:0;margin:9px 0}}
