@@ -58,6 +58,31 @@
   bindDownload('[data-download-link]', config.downloadUrl, 'eShokFix');
   bindDownload('[data-debloater-link]', config.debloaterUrl, 'eShok Debloater');
 
+  const whatsappDigits = String(config.whatsappNumber || '528992381001').replace(/\\D/g, '');
+  document.querySelectorAll('[data-whatsapp="trial"]').forEach((link) => {
+    link.href = 'https://wa.me/' + whatsappDigits + '?text=' + encodeURIComponent('Hola, descargué eShokFix y quiero solicitar mi prueba gratuita. ¿Me pueden ayudar con la activación?');
+    link.target = '_blank'; link.rel = 'noopener noreferrer';
+  });
+  document.querySelectorAll('[data-download-link]').forEach((link) => {
+    link.addEventListener('click', () => {
+      if (link.getAttribute('aria-disabled') === 'true') return;
+      const message = 'Hola, estoy descargando eShokFix y quiero solicitar mi prueba gratuita o información para adquirir una licencia. ¿Me pueden apoyar?';
+      window.open('https://wa.me/' + whatsappDigits + '?text=' + encodeURIComponent(message), '_blank', 'noopener,noreferrer');
+    });
+  });
+  document.querySelectorAll('[data-mail-form]').forEach((form) => {
+    form.addEventListener('submit', (event) => {
+      event.preventDefault();
+      if (!form.reportValidity()) return;
+      const kind = form.dataset.mailForm;
+      const labels = {quote:'Cotización o personalización eShokFix',suggestion:'Sugerencia para eShokFix',support:'Solicitud de soporte eShokFix'};
+      const data = new FormData(form);
+      const body = Array.from(data.entries()).map(([key, value]) => key + ': ' + String(value).trim()).join('\\n');
+      const subject = labels[kind] || 'Contacto eShok';
+      window.location.href = 'mailto:' + encodeURIComponent(config.contactEmail || 'salvadorvarelachavez@gmail.com') + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(body);
+    });
+  });
+
   function mexicoDate() {
     const parts = new Intl.DateTimeFormat('en-CA', {
       timeZone: 'America/Monterrey', year: 'numeric', month: '2-digit', day: '2-digit'
