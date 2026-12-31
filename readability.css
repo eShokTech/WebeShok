@@ -1,0 +1,14 @@
+/* Legibilidad: el contenido descriptivo conserva tamaños cómodos en escritorio y móvil. */
+.hero-lead,.section-heading>p,.feature-copy>p,.feature-card>p,.difference-copy>p,.difference-list small,.flow-card>p,.download-copy>p,.eco-card p,.faq-grid>div>p,.faq-list details p,.contact-card p{font-size:16px;line-height:1.78}
+.license-card>p{font-size:15px;line-height:1.68;min-height:78px}
+.license-card li{font-size:14px;line-height:1.6}
+.price-kicker,.price-regular,.license-status,.license-tag,.kicker,.eyebrow{letter-spacing:.09em}
+.strip-grid small,.float-note small,.download-caption,.report-card>small{font-size:12px}
+.phone-metrics small,.phone-add small,.phone-wa small,.ticket-main small{font-size:11px}
+.faq-list summary{font-size:16px;line-height:1.55}
+@media(max-width:520px){
+ .hero-lead,.section-heading>p,.feature-copy>p,.feature-card>p,.difference-copy>p,.difference-list small,.flow-card>p,.download-copy>p,.eco-card p,.faq-grid>div>p,.faq-list details p,.contact-card p{font-size:15.5px}
+ .license-card>p{font-size:15.5px;min-height:0}
+ .license-card li{font-size:14.5px}
+ .strip-grid small,.float-note small{font-size:11.5px}
+}

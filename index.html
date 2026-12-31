@@ -4,28 +4,29 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#6c4ab6">
-  <meta name="description" content="eShokFix: organiza órdenes de servicio, clientes, inventario, refacciones, caja, ventas, garantías y reportes desde una sola aplicación.">
-  <title>eShokFix | El centro de operaciones de tu taller</title>
-  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta name="description" content="eShokFix conecta órdenes de servicio, servicios, inventario, refacciones, clientes, caja, ventas y garantías para talleres de reparación.">
+  <title>eShokFix | Gestión inteligente para talleres</title>
+  <link rel="icon" href="assets/eshokfix-app-icon.png" type="image/png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="readability.css">
   <script defer src="site-config.js"></script>
   <script defer src="app.js"></script>
 </head>
 <body>
-  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <div class="ambient ambient-a"></div><div class="ambient ambient-b"></div>
   <header class="site-header" id="inicio">
     <div class="container nav-wrap">
       <a class="brand" href="#inicio" aria-label="eShokFix, inicio">
-        <span class="brand-mark"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M24 4 40.5 13.5v21L24 44 7.5 34.5v-21L24 4Z"/><path d="M24 13v22M13 19.2l22 9.6M35 19.2l-22 9.6"/><circle cx="24" cy="24" r="5"/></svg></span>
-        <span class="brand-word">eShok<span>Fix</span><small>by eShok Tech</small></span>
+        <img class="brand-icon" src="assets/eshokfix-app-icon.png" alt="">
+        <span class="brand-word">eShokFix<small>BY ESHOK TECH</small></span>
       </a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span></button>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false"><i></i><i></i></button>
       <nav class="main-nav" id="mainNav">
-        <a href="#producto">Producto</a><a href="#diferente">¿Por qué eShokFix?</a><a href="#licencias">Licencias</a><a href="#ecosistema">Ecosistema</a>
-        <a class="nav-cta" data-download-link href="https://github.com/eShokTech/eShokFixMobile/releaseslatest">Descargar APK <span>↗</span></a>
+        <a href="#producto">Producto</a><a href="#diferente">Diferenciadores</a><a href="#flujo">Flujo flexible</a><a href="#licencias">Licencias</a><a href="#ecosistema">Productos</a>
+        <a class="nav-cta" data-download-link data-ready-label="Descargar APK" data-pending-label="APK directo pronto" href="#descargas">Descargar APK <b>↗</b></a>
       </nav>
     </div>
   </header>
@@ -34,40 +35,118 @@
     <section class="hero section-pad">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <div class="eyebrow"><span class="eyebrow-dot"></span> GESTIÓON INTELIGENTE PARA TALLERES</div>
+          <div class="eyebrow"><i></i> GESTIÓN INTELIGENTE PARA TALLERES</div>
           <h1>Tu taller tiene mucho trabajo.<br><span>Que no tenga desorden.</span></h1>
-          <p class="hero-lead">Órdenes de servicio, clientes, inventario, refacciones, ventas e garantías. Todo conectado en una aplicación creada para quienes reparan y también administran.</p>
+          <p class="hero-lead">Órdenes, servicios, clientes, inventario, refacciones, caja y garantías. Todo conectado en una aplicación pensada para quienes reparan y también administran.</p>
           <div class="hero-actions">
-            <a class="button button-primary" data-download-link href="https://github.com/eShokTech/eShokFixMobile/releases/latest"><span class="button-icon">�</span> Descargar eShokFix</a>
-            <a class="button button-ghost" href="#producto">Conocer la aplicación <span>↘</span></a>
+            <a class="button primary" data-download-link data-ready-label="Descargar eShokFix" data-pending-label="Descarga directa pronto" href="#descargas"><b>↓</b> Descargar eShokFix</a>
+            <a class="button secondary" href="#producto">Conocer la aplicación <b>↘</b></a>
           </div>
-          <div class="hero-proof"><div class="proof-avatars"><span>e</span><span>F</span><span>+</span></div><p><strong>Una sola operación.</strong><br><span>Del mostrador al banco de reparación.</span></p></div>
+          <div class="hero-proof"><span class="proof-dot"></span><p><strong>Una sola operación.</strong><br>Del mostrador al banco de reparación.</p></div>
         </div>
-        <div class="hero-visual" aria-label="Vista ilustrativa del panel de eShokFix">
-          <div class="visual-orbit orbit-a"></div><div class="visual-orbit orbit-b"></div>
-          <div class="floating-chip chip-top"><span class="chip-icon violet">�1</span><span><b>Órdenes bajo control</b><small>Seguimiento por etapas</small></span><i class="live-dot"></i></div>
-          <div class="app-window">
-            <div class="app-topbar"><div class="mini-brand"><span class="mini-logo">e</span><b>eShok<span>Fix</span></b></div><div class="window-dots"><i></i><i></i><i></i></div>
-            <div class="app-body">
-              <aside class="mock-right"></aside>
-              <div class="mock-content">
-                <div class="mock-heading"><div><small>ESPACIO DE TRABAJO</small><h3>Resumen general</h3></div><div class="mock-date">Hoy <b>⌄</b></div></div>
-                <div class="metric-row"><div class="metric"><small>Órdenes activas</small><b>24</b><span class="metric-up">● En seguimiento</span></div><div class="metric"><small>Listas para entregar</small><b>08</b><span class="metric-soft">� Por cerrar</span></div></div>
-                <div class="mock-panel"><div class="panel-title"><b>Flujo de trabajo</b><small>Estado de las órdenes</small></div><div class="status-bars"><div><span>Registrado</span><i><em style="width:76%"></em></i><b>12</b></div><div><span>Diagnóstico</span><i><em style="width:48%"></em></i><b>07</b></div><div><span>En reparación</span><i><em style="width:62%"></em></i><b>09</b></div><div><span>Listo</span><i><em style="width:35%"></em></i><b>05</b></div></div></div>
-                <div class="mock-bottom"><div class="mini-order"><span class="mini-check">✓</span><span><b>Orden #0248</b><small>Samsung · En reparación</small></span><strong>›</strong></div><div class="mini-order"><span class="mini-check pale">$</span><span><b>Venta en caja</b><small>Mostrador · Registrada</small></span><strong>›</strong></div></div>
-              </div>
+        <div class="hero-visual" aria-label="Representación móvil ilustrativa de eShokFix">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="float-note note-top"><b>✧</b><span><strong>Servicios flexibles</strong><small>El trabajo se adapta a cada orden</small></span></div>
+          <div class="phone-device">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="phone-appbar"><img src="assets/eshokfix-app-icon.png" alt=""><b>eShokFix</b><span>•••</span></div>
+              <div class="phone-greeting"><small>ESPACIO DEL TALLER</small><strong>Tu operación, al día.</strong></div>
+              <div class="phone-metrics"><div><small>Órdenes abiertas</small><b>08</b></div><div><small>Listas para entregar</small><b>03</b></div></div>
+              <div class="phone-order"><div><small>ORDEN #0248</small><i>ACTIVA</i></div><strong>Cambio de pantalla</strong><span>● Reparando</span><div class="phone-progress"><i></i><i></i><i></i><i></i></div></div>
+              <div class="phone-add"><b>＋</b><span><strong>Agregar otro servicio</strong><small>Incorpora lo que aparezca durante la reparación.</small></span></div>
+              <div class="phone-wa"><b>◉</b><span><strong>Informar al cliente</strong><small>Compartir actualización por WhatsApp</small></span><i>↗</i></div>
+              <div class="phone-tabs"><i>⌂</i><i>▤</i><i>▦</i><i>◉</i></div>
             </div>
           </div>
-          <div class="floating-chip chip-bottom"><span class="chip-icon mint">✓</span><span><b>Inventario conectado</b><small>Venta o refacción</small></span></div>
-          <div class="spark spark-1">✦</div><div class="spark spark-2">✧</div><div class="spark spark-3">✦</div>
+          <div class="float-note note-bottom"><b>✦</b><span><strong>Inventario conectado</strong><small>Venta o refacción</small></span></div>
+          <span class="spark spark-a">✧</span><span class="spark spark-b">✦</span><span class="spark spark-c">✧</span>
         </div>
       </div>
-      <div class="container hero-foot"><span>DISEÑADO PARA_FOR EL JÁ DÍA TALLER</span><div class="foot-line"></div><span>REPARACIÓN · CAJA · INVENTARIO · CONTROL</span></div>
+      <div class="container hero-foot"><span>DISEÑADO PARA EL DÍA A DÍA DEL TALLER</span><i></i><span>REPARACIÓN · CAJA · INVENTARIO · CONTROL</span></div>
     </section>
 
-    <section class="intro-strip"><div class="container strip-grid"><div><span class="strip-number">01</span><b>De la recepción</n><small>al diagnóstico</small></div><div><span class="strip-number">02</span><b>De la reparación</b><small>a la entrega</small></div><div><span class="strip-number">03</span><b>Del inventario</b><small>a la venta</small></div><div><span class="strip-number">04</span><b>De la operación</b><small>a tus reportes</small></div></div></section>
+    <section class="intro-strip"><div class="container strip-grid">
+      <div><b>Órdenes de servicio</b><small>Seguimiento por trabajo</small></div><div><b>Inventario compartido</b><small>Venta y refacciones</small></div><div><b>Caja y POS</b><small>Operación conectada</small></div><div><b>Historial y garantías</b><small>Todo en contexto</small></div>
+    </div></section>
 
     <section class="section section-pad" id="producto">
       <div class="container">
-        <div class="section-heading center"><div class="eyebrow">CONOCE eShokFix</div><h2>Más que registrar reparaciones.<br><span>Administra todo el movimiento.</span></h2><p>eShokFix conecta las tareas que normalmente terminan repartidas entre libretas, hojas de cálculo y aplicaciones distintas.</p></div>
+        <div class="section-heading center"><div class="eyebrow">CONOCE ESHOKFIX</div><h2>Más que registrar reparaciones.<br><span>Administra todo el movimiento.</span></h2><p>Conecta tareas que normalmente terminan repartidas entre libretas, hojas de cálculo y aplicaciones distintas.</p></div>
         <div class="feature-grid">
+          <article class="feature-card feature-large"><div class="feature-icon purple">▤</div><div class="feature-copy"><span class="kicker">SERVICIO TÉCNICO</span><h3>Órdenes con seguimiento real</h3><p>Registra equipos, clientes y servicios. Consulta el estado de cada trabajo y conserva su información hasta la entrega.</p><div class="state-pills"><span class="state registered">Registrado</span><span class="state diagnosis">Diagnóstico</span><span class="state repair">En reparación</span><span class="state ready">Listo</span></div></div><div class="order-ticket"><div class="ticket-head"><b>ORDEN #0248</b><span>● ACTIVA</span></div><div class="ticket-main"><i>▯</i><span><strong>Cambio de pantalla</strong><small>Servicio seleccionado</small></span></div><div class="ticket-state">REPARANDO</div><div class="ticket-foot"><span>Servicio en curso</span><b>↗</b></div></div></article>
+          <article class="feature-card"><div class="feature-icon mint">▦</div><span class="kicker">INVENTARIO</span><h3>Una pieza, dos posibilidades</h3><p>Administra piezas y productos para venderlos en mostrador o utilizarlos como refacciones dentro de una reparación.</p><div class="feature-strip mint-strip"><b>Venta en POS</b><span>↔</span><b>Refacción</b></div></article>
+          <article class="feature-card"><div class="feature-icon peach">$</div><span class="kicker">CAJA Y POS</span><h3>El mostrador también cuenta</h3><p>Realiza ventas rápidas, busca productos, registra cobros y consulta movimientos de caja en el mismo entorno.</p><div class="feature-strip peach-strip"><small>Venta rápida</small><strong>$1,250.00</strong></div></article>
+          <article class="feature-card"><div class="feature-icon sky">◉</div><span class="kicker">CLIENTES</span><h3>Historial en un mismo lugar</h3><p>Consulta los datos del cliente y sus servicios anteriores para dar seguimiento sin reconstruir su historia cada vez.</p><div class="client-chip"><b>JM</b><span><strong>Historial del cliente</strong><small>Órdenes y servicios</small></span><i>↗</i></div></article>
+          <article class="feature-card"><div class="feature-icon gold">◇</div><span class="kicker">GARANTÍAS</span><h3>Después de entregar, sigues al tanto</h3><p>Da seguimiento a las garantías y conserva el contexto de los trabajos que ya salieron del taller.</p><div class="feature-strip gold-strip"><b>Garantía registrada</b><span>En seguimiento ●</span></div></article>
+          <article class="feature-card feature-wide"><div><div class="feature-icon violet">▥</div><span class="kicker">VISIBILIDAD DEL NEGOCIO</span><h3>Deja que los números cuenten la historia</h3><p>Consulta reportes y movimientos para entender mejor lo que ocurre desde el servicio hasta la venta.</p></div><div class="report-card"><div><span>Actividad del negocio</span><b>•••</b></div><strong>Resumen <i>↗</i></strong><div class="bars"><i style="height:28%"></i><i style="height:48%"></i><i style="height:37%"></i><i style="height:65%"></i><i style="height:54%"></i><i style="height:82%"></i><i style="height:72%"></i><i style="height:100%"></i><i style="height:76%"></i><i style="height:89%"></i></div><small>SEM 01　 SEM 02　 SEM 03　 SEM 04</small></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="difference-section section-pad" id="diferente">
+      <div class="container difference-grid">
+        <div class="difference-art"><div class="difference-glow"></div><div class="concept-card concept-back"><small>INVENTARIO</small><strong>Catálogo compartido</strong><b>▦</b></div><div class="concept-card concept-front"><small>ESHKFIX · OPERACIÓN CONECTADA</small><div class="concept-flow"><span>Orden</span><i>+</i><span>Refacción</span><i>+</i><span>Caja</span></div><strong>Todo conectado.</strong></div><div class="floating-pill">✦ Sin duplicar el trabajo</div></div>
+        <div class="difference-copy"><div class="eyebrow">LO QUE NOS HACE DIFERENTES</div><h2>No es solo una app para técnicos.<br><span>Es una herramienta para el negocio completo.</span></h2><p>eShokFix reúne el trabajo operativo en un mismo lugar: desde que defines los servicios hasta que cobras, entregas y das seguimiento.</p>
+          <div class="difference-list">
+            <div><b>✓</b><p><strong>Reparación y venta conviven.</strong><small>El inventario participa en el punto de venta y también en las órdenes de servicio.</small></p></div>
+            <div><b>✓</b><p><strong>Los servicios no obligan a seguir una ruta rígida.</strong><small>Una reparación puede iniciar directamente en el estado que corresponde y crecer si aparece otro trabajo.</small></p></div>
+            <div><b>✓</b><p><strong>El cliente se mantiene informado.</strong><small>Puedes agregar servicios al expediente y avisar las novedades por WhatsApp.</small></p></div>
+            <div><b>✓</b><p><strong>La operación conserva el contexto.</strong><small>Clientes, caja, garantías e informes forman parte de la misma experiencia.</small></p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="workflow-section section-pad" id="flujo">
+      <div class="container">
+        <div class="section-heading center"><div class="eyebrow">UN FLUJO FLEXIBLE</div><h2>La reparación marca el camino.<br><span>eShokFix se adapta al trabajo real.</span></h2><p>No todos los equipos pasan por los mismos pasos. Selecciona los servicios y continúa desde el punto que corresponde.</p></div>
+        <div class="flexible-flow">
+          <article class="flow-card"><div class="flow-icon">▤</div><small>SELECCIONA LOS SERVICIOS</small><h3>Define qué vas a reparar</h3><div class="service-chip active">✓ Cambio de pantalla</div><div class="service-chip">＋ Servicio adicional</div><p>La orden inicia con los trabajos que elegiste.</p></article>
+          <div class="flow-bridge"><span>↔</span><small>AVANCE REAL</small></div>
+          <article class="flow-card"><div class="flow-icon">⚒</div><small>COMIENZA DONDE APLICA</small><h3>Puede iniciar reparando</h3><div class="repair-state"><i></i><b>REPARANDO</b><span>Cambio de pantalla</span></div><p>Si el servicio ya está definido, no hace falta forzar pasos que no corresponden.</p></article>
+          <div class="flow-bridge"><span>＋</span><small>SI SURGE ALGO MÁS</small></div>
+          <article class="flow-card"><div class="flow-icon">✧</div><small>ACTUALIZA LA MISMA ORDEN</small><h3>Añade y mantén informado</h3><div class="extra-service"><b>+ Revisión de micrófono</b><small>Servicio añadido al expediente</small></div><div class="whatsapp-note"><b>◉</b> Avisar al cliente por WhatsApp</div><p>Agrega lo que encontraste y comparte la actualización con el cliente.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="license-section section-pad" id="licencias">
+      <div class="container">
+        <div class="section-heading center"><div class="eyebrow">ELIGE TU VIGENCIA</div><h2>Una licencia para cada<br><span>ritmo de crecimiento.</span></h2><p>Cada tarjeta conserva la identidad visual de su categoría y muestra el precio promocional de enero y la tarifa regular.</p></div>
+        <div class="license-grid" id="licenseGrid" aria-live="polite"></div>
+        <p class="license-note" id="licenseNote">✦ Promoción de inicio de año válida del 1 al 31 de enero de 2027. Después de enero aplican los precios regulares indicados. La licencia Fundador eShok queda sujeta a cotización directa.</p>
+      </div>
+    </section>
+
+    <section class="download-section section-pad" id="descargas"><div class="container download-panel">
+      <div class="download-copy"><div class="eyebrow light">LISTO PARA DAR EL SIGUIENTE PASO</div><h2>Lleva el control<br>en tu bolsillo.</h2><p>Descarga el instalador APK directo de eShokFix para Android desde el alojamiento oficial de eShok. Sin páginas intermedias ni redirecciones a sitios de terceros.</p><div class="download-actions"><a class="button white" data-download-link data-ready-label="Descargar APK" data-pending-label="Descarga directa pronto" href="#descargas">↓ Descargar APK</a><a class="download-secondary" href="#licencias">Conocer licencias ↗</a></div><small class="download-caption">Android · Archivo APK · Descarga directa desde infraestructura eShok.</small></div>
+      <div class="download-art"><div class="download-glow"></div><div class="download-device"><img src="assets/eshokfix-app-icon.png" alt="Icono oficial de eShokFix"><strong>eShokFix</strong><small>Tu taller, conectado.</small><div><span>Órdenes abiertas</span><b>08</b></div><div><span>Servicio en curso</span><b>Cambio de pantalla</b></div></div><span class="download-star a">✧</span><span class="download-star b">✦</span></div>
+    </div></section>
+
+    <section class="ecosystem-section section-pad" id="ecosistema">
+      <div class="container"><div class="section-heading"><div class="eyebrow">PRODUCTOS DISPONIBLES</div><h2>Dos herramientas.<br><span>Listas para resolver.</span></h2><p>Actualmente, los productos disponibles para adquirir son eShokFix y eShok Debloater. Presentamos solo herramientas listas para venta.</p></div>
+        <div class="ecosystem-grid">
+          <article class="eco-card featured"><img src="assets/eshokfix-app-icon.png" alt="" class="eco-icon"><small>PRODUCTO PRINCIPAL</small><h3>eShokFix</h3><p>Gestión para talleres de reparación: órdenes, servicios, clientes, inventario, refacciones, caja, ventas, garantías y reportes.</p><a href="#producto">Conocer eShokFix ↗</a></article>
+          <article class="eco-card"><div class="eco-icon debloater-icon">e⌘</div><small>HERRAMIENTA TÉCNICA</small><h3>eShok Debloater</h3><p>Herramienta de escritorio para administrar y optimizar dispositivos Android desde una PC Windows.</p><a href="#contacto">Consultar eShok Debloater ↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section section-pad"><div class="container faq-grid"><div><div class="eyebrow">PREGUNTAS FRECUENTES</div><h2>Lo importante,<br><span>sin letras chiquitas.</span></h2><p>Una guía rápida para conocer eShokFix, sus licencias y el proceso de instalación.</p><a class="faq-contact" href="#contacto">¿Tienes otra pregunta? ↗</a></div><div class="faq-list">
+      <details><summary>¿Qué tipo de negocios pueden utilizar eShokFix?<b>+</b></summary><p>Está pensado para talleres y negocios de reparación que necesitan organizar órdenes, servicios, clientes, inventario, ventas, caja y garantías.</p></details>
+      <details><summary>¿Las licencias tienen diferentes funciones?<b>+</b></summary><p>Las modalidades presentadas se distinguen por su vigencia y precio. Las funciones habilitadas se confirman según las condiciones de la licencia contratada.</p></details>
+      <details><summary>¿Cómo se activa una licencia?<b>+</b></summary><p>La licencia se vincula con la organización durante el proceso de activación. Al contratar recibirás las indicaciones para completar el registro.</p></details>
+      <details><summary>¿Cómo descargo la aplicación?<b>+</b></summary><p>El botón de esta página descarga el archivo APK directamente desde el alojamiento oficial de eShok, sin enviarte a una página de publicaciones.</p></details>
+      <details><summary>¿Qué productos eShok puedo adquirir?<b>+</b></summary><p>Actualmente, eShokFix y eShok Debloater son los productos disponibles para adquirir.</p></details>
+    </div></div></section>
+
+    <section class="contact-section section-pad" id="contacto"><div class="container contact-card"><div><div class="eyebrow">HABLEMOS DE TU OPERACIÓN</div><h2>Tu taller puede trabajar<br><span>con más orden y control.</span></h2><p>Conoce las opciones de licencia y encuentra el punto de partida adecuado para tu negocio.</p></div><div class="contact-actions"><a class="button primary" id="contactButton" href="#licencias">Consultar licencias ↗</a><small>Configura WhatsApp o correo comercial en <code>site-config.js</code>.</small></div></div></section>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="brand footer-brand" href="#inicio"><img class="brand-icon" src="assets/eshokfix-app-icon.png" alt=""><span class="brand-word">eShokFix<small>BY ESHOK TECH</small></span></a><p>Herramientas que conectan el trabajo,<br>la tecnología y los negocios.</p><div class="footer-links"><a href="#producto">Producto</a><a href="#licencias">Licencias</a><a href="#ecosistema">Productos</a><a data-download-link data-ready-label="Descargas" data-pending-label="Descargas" href="#descargas">Descargas</a></div></div><div class="container footer-bottom"><span>© <span id="year"></span> eShok Tech. Todos los derechos reservados.</span><span>eShokFix · Gestión para talleres</span></div></footer>
+
+  <div class="modal-backdrop" id="planModal" hidden><div class="plan-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><button class="modal-close" id="modalClose" aria-label="Cerrar">×</button><div class="modal-eyebrow">DETALLES DE LA LICENCIA</div><h3 id="modalTitle">Licencia</h3><p id="modalIntro"></p><div class="modal-detail-list" id="modalDetails"></div><div class="modal-footnote" id="modalFootnote"></div><a class="button primary modal-action" href="#contacto" id="modalAction">Consultar esta licencia ↗</a></div></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
