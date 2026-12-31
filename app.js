@@ -72,12 +72,102 @@
   const promoVisible = promoState !== 'ended';
 
   const plans = [
-    {key:'monthly',tone:'monthly',symbol:'◈',tag:'LILA',name:'Mensual',duration:'1',unit:'mes',promo:'$99',promoUnit:'/ mes',regular:'$120',regularUnit:'/ mes',summary:'Precio de lanzamiento durante los primeros 3 meses; después aplica la mensualidad regular.',bullets:['Acceso por periodos de 1 mes','Primeros 3 meses: $99 por mes','Después: $120 por mes'],details:['Promoción válida para contrataciones del 1 al 31 de enero de 2027.','La mensualidad promocional es de $99 durante los primeros 3 meses.','A partir del cuarto mes, la mensualidad regular es de $120.','La vigencia de cada periodo mensual es de 1 mes.'],status:'VIGENCIA MENSUAL'},
-    {key:'quarterly',tone:'quarterly',symbol:'✧',tag:'LILA PREMIUM',name:'Trimestral',duration:'3',unit:'meses',promo:'$297',promoUnit:'/ 3 meses',regular:'$360',regularUnit:'/ 3 meses',summary:'Tres meses completos con precio promocional durante enero.',bullets:['Acceso por 3 meses','Promoción: $297 total','Precio regular: $360 por periodo'],details:['Promoción válida para contrataciones del 1 al 31 de enero de 2027.','Precio promocional: $297 por 3 meses.','Precio regular después de la promoción: $360 por 3 meses.','La renovación se realiza al terminar la vigencia contratada.'],status:'VIGENCIA DE 3 MESES'},
-    {key:'semiannual',tone:'semiannual',symbol:'◇',tag:'PLATA',name:'Semestral',duration:'6',unit:'meses',promo:'$594',promoUnit:'/ 6 meses',regular:'$720',regularUnit:'/ 6 meses',summary:'Seis meses completos con el mismo precio promocional mensual.',bullets:['Acceso por 6 meses','Promoción: $594 total','Precio regular: $720 por periodo'],details:['Promoción válida para contrataciones del 1 al 31 de enero de 2027.','Precio promocional: $594 por 6 meses.','Precio regular después de la promoción: $720 por 6 meses.','La renovación se realiza al terminar la vigencia contratada.'],status:'VIGENCIA DE 6 MESES'},
-    {key:'annual',tone:'annual',symbol:'✦',tag:'ORO',name:'Anual',duration:'1',unit:'año',promo:'$1,000',promoUnit:'/ año',regular:'$1,440',regularUnit:'/ año',summary:'Una vigencia de doce meses a precio especial de lanzamiento.',bullets:['Acceso por 1 año','Promoción: $1,000 total','Precio regular: $1,440 por año'],details:['Promoción válida para contrataciones del 1 al 31 de enero de 2027.','Precio promocional: $1,000 por 12 meses.','Precio regular después de la promoción: $1,440 por año.','La renovación se realiza al terminar la vigencia contratada.'],status:'VIGENCIA ANUAL'},
-    {key:'lifetime',tone:'lifetime',symbol:'❖',tag:'DIAMANTE',name:'Fundador eShok',duration:'∞',unit:'',promo:'$3,000',promoUnit:'pago único',regular:'Cotización directa',regularUnit:'',summary:'La licencia Fundador eShok: una licencia permanente con precio especial durante enero.',bullets:['Licencia permanente','Promoción de fundador: $3,000','Después de enero: cotización directa'],details:['Promoción válida para contrataciones del 1 al 31 de enero de 2027.','Precio de lanzamiento: $3,000, pago único.','Licencia permanente, sin fecha de vencimiento.','Después de enero, el precio queda sujeto a cotización directa.'],status:'FUNDADOR · SIN VENCIMIENTO',founder:true}
-  ];
+    {
+      key:'monthly',tone:'monthly',symbol:'◈',tag:'LILA',name:'Mensual',duration:'1',unit:'mes',
+      promo:'$99',promoUnit:'/ mes',regular:'$120',regularUnit:'/ mes',
+      summary:'Todas las herramientas de eShokFix y eShok Debloater durante 1 mes.',
+      bullets:[
+        'eShokFix completo: órdenes, clientes, servicios, inventario, caja, ventas y garantías.',
+        'eShok Debloater incluido durante el mismo mes.',
+        'Nuevos módulos y apps eShok incluidos mientras tu licencia esté activa.',
+        'Adaptaciones especiales para tu negocio con costo adicional.'
+      ],
+      details:[
+        'Acceso durante 1 mes a las funciones de eShokFix: órdenes de servicio, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
+        'eShok Debloater se incluye sin contratar otra licencia y funciona durante el mismo periodo de tu licencia eShokFix.',
+        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos mientras tu licencia permanezca activa.',
+        'Puedes solicitar cambios personalizados para adaptar la aplicación a tu negocio; estas solicitudes tienen un costo adicional.',
+        'Promoción de $99 durante los primeros 3 meses para nuevas contrataciones en enero de 2027. Después, la mensualidad es de $120.'
+      ],
+      status:'VIGENCIA MENSUAL'
+    },
+    {
+      key:'quarterly',tone:'quarterly',symbol:'✧',tag:'LILA PREMIUM',name:'Trimestral',duration:'3',unit:'meses',
+      promo:'$297',promoUnit:'/ 3 meses',regular:'$360',regularUnit:'/ 3 meses',
+      summary:'Tres meses de eShokFix y eShok Debloater, con módulos y apps eShok incluidos.',
+      bullets:[
+        'eShokFix completo: órdenes, clientes, servicios, inventario, caja, ventas y garantías.',
+        'eShok Debloater incluido durante los mismos 3 meses.',
+        'Nuevos módulos y apps eShok incluidos mientras tu licencia esté activa.',
+        'Adaptaciones especiales para tu negocio con costo adicional.'
+      ],
+      details:[
+        'Acceso durante 3 meses a las funciones de eShokFix: órdenes de servicio, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
+        'eShok Debloater se incluye sin contratar otra licencia y funciona durante los mismos 3 meses.',
+        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos mientras tu licencia permanezca activa.',
+        'Puedes solicitar cambios personalizados para adaptar la aplicación a tu negocio; estas solicitudes tienen un costo adicional.',
+        'Precio promocional: $297 por 3 meses. Precio regular: $360 por 3 meses.'
+      ],
+      status:'VIGENCIA DE 3 MESES'
+    },
+    {
+      key:'semiannual',tone:'semiannual',symbol:'◇',tag:'PLATA',name:'Semestral',duration:'6',unit:'meses',
+      promo:'$594',promoUnit:'/ 6 meses',regular:'$720',regularUnit:'/ 6 meses',
+      summary:'Seis meses de acceso al ecosistema eShok, con todas las funciones incluidas.',
+      bullets:[
+        'eShokFix completo: órdenes, clientes, servicios, inventario, caja, ventas y garantías.',
+        'eShok Debloater incluido durante los mismos 6 meses.',
+        'Nuevos módulos y apps eShok incluidos mientras tu licencia esté activa.',
+        'Adaptaciones especiales para tu negocio con costo adicional.'
+      ],
+      details:[
+        'Acceso durante 6 meses a las funciones de eShokFix: órdenes de servicio, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
+        'eShok Debloater se incluye sin contratar otra licencia y funciona durante los mismos 6 meses.',
+        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos mientras tu licencia permanezca activa.',
+        'Puedes solicitar cambios personalizados para adaptar la aplicación a tu negocio; estas solicitudes tienen un costo adicional.',
+        'Precio promocional: $594 por 6 meses. Precio regular: $720 por 6 meses.'
+      ],
+      status:'VIGENCIA DE 6 MESES'
+    },
+    {
+      key:'annual',tone:'annual',symbol:'✦',tag:'ORO',name:'Anual',duration:'1',unit:'año',
+      promo:'$1,000',promoUnit:'/ año',regular:'$1,440',regularUnit:'/ año',
+      summary:'Un año completo y adaptaciones para tu negocio sin costo adicional.',
+      bullets:[
+        'eShokFix completo y eShok Debloater durante 12 meses.',
+        'Nuevos módulos y apps eShok incluidos durante tu vigencia.',
+        'Solicita adaptaciones de la app para tu negocio sin costo adicional.',
+        'Actualizaciones y mejoras incluidas durante tu licencia.'
+      ],
+      details:[
+        'Acceso durante 12 meses a las funciones de eShokFix: órdenes de servicio, clientes, servicios, inventario, refacciones, caja, punto de venta, garantías y reportes.',
+        'eShok Debloater se incluye sin contratar otra licencia y funciona durante los mismos 12 meses.',
+        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos durante tu vigencia.',
+        'Puedes solicitar adaptaciones y cambios en tu aplicación para ajustarla a la operación de tu negocio sin costo adicional.',
+        'Precio promocional: $1,000 por 12 meses. Precio regular: $1,440 por año.'
+      ],
+      status:'VIGENCIA ANUAL'
+    },
+    {
+      key:'lifetime',tone:'lifetime',symbol:'❖',tag:'DIAMANTE',name:'Fundador eShok',duration:'∞',unit:'',
+      promo:'$3,000',promoUnit:'pago único',regular:'Cotización directa',regularUnit:'',
+      summary:'Acceso permanente al ecosistema eShok y adaptaciones para tu negocio sin costo adicional.',
+      bullets:[
+        'Licencia permanente de eShokFix.',
+        'eShok Debloater incluido permanentemente.',
+        'Nuevos módulos y apps eShok incluidos en tu licencia.',
+        'Solicita adaptaciones de la app para tu negocio sin costo adicional.'
+      ],
+      details:[
+        'Licencia permanente de eShokFix, sin fecha de vencimiento.',
+        'eShok Debloater se incluye como parte del ecosistema, también de forma permanente.',
+        'Los nuevos módulos y aplicaciones que se incorporen al ecosistema eShok estarán incluidos en tu licencia.',
+        'Puedes solicitar adaptaciones y cambios en tu aplicación para ajustarla a la operación de tu negocio sin costo adicional.',
+        'Precio de lanzamiento: $3,000, pago único, para contrataciones del 1 al 31 de enero de 2027. Después de enero, el precio queda sujeto a cotización directa.'
+      ],
+      status:'FUNDADOR · SIN VENCIMIENTO',founder:true
+    }
+  ];;
 
   const promoLabel = promoState === 'upcoming' ? 'INICIA 1 ENERO 2027' : (promoState === 'active' ? 'PROMOCIÓN ENERO 2027' : 'PRECIO REGULAR');
 
@@ -88,13 +178,13 @@
     const regular = promoVisible
       ? '<div class="price-regular"><del>' + plan.regular + '</del><span>' + (plan.key === 'lifetime' ? 'después: cotización' : 'precio regular') + '</span></div>'
       : '<div class="price-regular"><span>' + (plan.key === 'lifetime' ? 'Consultar condiciones directamente' : 'Tarifa regular vigente') + '</span></div>';
-    const founder = plan.founder ? '<span class="founder-ribbon">FUNDADOR ESHOK</span>' : '';
+    const founder = plan.founder ? '<span class="founder-ribbon">✦ LICENCIA FUNDADOR ESHOK</span>' : '';
     const items = plan.bullets.map((item) => '<li>' + item + '</li>').join('');
     return '<article class="license-card ' + plan.tone + '">' +
       '<div class="license-shine"></div><span class="firefly ff-a"></span><span class="firefly ff-b"></span><span class="firefly ff-c"></span>' +
       '<div class="license-top"><span class="license-symbol">' + plan.symbol + '</span><span class="license-tag">' + plan.tag + '</span></div>' +
       '<div class="license-name">' + plan.name + '</div><div class="license-duration">' + duration + '</div>' +
-      '<div class="license-price"><div class="price-kicker">' + promoLabel + '</div><div class="price-current"><strong>' + price + '</strong>' + (unit ? '<small>' + unit + '</small>' : '') + '</div>' + regular + founder + '</div>' +
+      '<div class="license-price"><div class="price-kicker">' + promoLabel + '</div><div class="price-current"><strong>' + price + '</strong>' + (unit ? '<small>' + unit + '</small>' : '') + '</div>' + regular + '</div>' + founder +
       '<p>' + plan.summary + '</p><div class="license-divider"></div><ul>' + items + '</ul>' +
       '<button class="license-more" type="button" data-plan="' + plan.key + '">Ver condiciones <span>↗</span></button>' +
       '<div class="license-status"><i></i>' + plan.status + '</div></article>';
