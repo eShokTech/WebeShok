@@ -200,3 +200,7 @@
 .eco-icon{object-fit:contain;background:#161323;border-radius:14px}
 @media(max-width:900px){.help-grid{grid-template-columns:1fr 1fr}.trial-panel{grid-template-columns:1fr .7fr}}
 @media(max-width:620px){.trial-panel{grid-template-columns:1fr}.trial-mark{max-width:300px;margin:auto}.help-grid,.support-levels{grid-template-columns:1fr}.help-card>p{min-height:0}}
+
+/* El panel del teléfono muestra el logotipo completo de eShokFix, no el icono genérico. */
+.download-device .download-device-logo{width:82px;height:82px;object-fit:contain;border-radius:0;background:transparent;box-shadow:0 8px 24px rgba(20,10,40,.14);margin-bottom:2px}
+.app-showcase-copy h3{max-width:100%;overflow-wrap:anywhere}
