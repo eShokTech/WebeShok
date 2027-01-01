@@ -204,3 +204,92 @@
 /* El panel del teléfono muestra el logotipo completo de eShokFix, no el icono genérico. */
 .download-device .download-device-logo{width:82px;height:82px;object-fit:contain;border-radius:0;background:transparent;box-shadow:0 8px 24px rgba(20,10,40,.14);margin-bottom:2px}
 .app-showcase-copy h3{max-width:100%;overflow-wrap:anywhere}
+
+
+/* Tarjeta principal de acceso Android: la captura de inicio vive aquí, no en la galería. */
+.hero-login-visual{
+  height:610px;
+  padding:28px;
+  border:1px solid #7656ad;
+  border-radius:34px;
+  background:
+    radial-gradient(circle at 76% 18%,rgba(204,181,255,.28),transparent 28%),
+    radial-gradient(circle at 14% 88%,rgba(155,115,220,.26),transparent 34%),
+    linear-gradient(138deg,#25133f 0%,#4b287e 48%,#6c4ab6 100%);
+  box-shadow:0 28px 75px rgba(53,29,91,.23),inset 0 1px 0 rgba(255,255,255,.18);
+  overflow:hidden;
+}
+.hero-login-visual:before,.hero-login-visual:after{
+  content:"";position:absolute;border:1px solid rgba(255,255,255,.13);border-radius:50%;pointer-events:none;
+}
+.hero-login-visual:before{width:440px;height:440px;right:-190px;top:-170px}
+.hero-login-visual:after{width:340px;height:340px;left:-170px;bottom:-180px}
+.hero-login-orbit{position:absolute;width:340px;height:340px;border:1px solid rgba(255,255,255,.12);border-radius:50%;top:130px;left:50%;transform:translateX(-50%)}
+.hero-login-copy{position:absolute;z-index:3;top:34px;left:34px;right:34px;display:grid;gap:8px;color:#fff;text-align:left}
+.hero-login-copy>span{font-size:10px;font-weight:900;letter-spacing:.17em;color:#d7c6f5}
+.hero-login-copy strong{font:800 clamp(23px,2.4vw,31px)/1.15 Manrope,sans-serif;letter-spacing:-.04em}
+.hero-login-copy small{font-size:13px;line-height:1.5;color:#e2d8f1;max-width:330px}
+.hero-login-visual .phone-device{width:220px;height:430px;margin-top:135px;transform:rotate(0);border-color:#28242f;box-shadow:0 24px 55px rgba(13,7,25,.45),0 0 0 1px rgba(255,255,255,.22)}
+.hero-login-visual .phone-screen-real{border-radius:31px!important}
+.hero-login-visual .phone-screen-real>img{object-fit:cover;object-position:top center;border-radius:29px}
+.hero-login-visual .spark{z-index:4;color:#e6d7ff}
+.hero-login-visual .spark-a{top:48%;left:9%}
+.hero-login-visual .spark-b{right:9%;bottom:15%}
+.hero-login-visual .spark-c{right:12%;top:27%}
+
+/* Compatibilidad de impresoras: Bluetooth, USB por Bridge y red. */
+.printer-feature-card{
+  display:grid;grid-template-columns:minmax(0,1.12fr) minmax(300px,.88fr);gap:32px;align-items:center;
+  margin-top:18px;padding:clamp(26px,4vw,42px);border:1px solid #4f3487;border-radius:26px;
+  color:#fff;background:radial-gradient(circle at 80% 12%,rgba(190,161,242,.24),transparent 30%),linear-gradient(125deg,#281842,#4c2b80 58%,#6c4ab6);
+  box-shadow:0 22px 52px rgba(57,34,94,.16);overflow:hidden;position:relative;
+}
+.printer-feature-copy{position:relative;z-index:2}
+.printer-feature-kicker{display:flex;align-items:center;gap:9px;color:#d8c9f2;font-size:10px;font-weight:900;letter-spacing:.13em}
+.printer-feature-kicker span{display:grid;place-items:center;width:29px;height:29px;border-radius:9px;background:#ffffff20;color:#fff;font-size:18px}
+.printer-feature-copy h3{max-width:600px;margin:16px 0 12px;font:800 clamp(25px,3vw,36px)/1.14 Manrope,sans-serif;letter-spacing:-.04em}
+.printer-feature-copy h3 span{color:#d8c6ff}
+.printer-feature-copy>p{max-width:620px;margin:0;color:#eee7f8;font-size:15px;line-height:1.7}
+.printer-feature-copy>p strong{color:#fff}
+.printer-feature-points{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 14px}
+.printer-feature-points span{display:inline-flex;align-items:center;gap:6px;padding:7px 10px;border:1px solid #ffffff30;border-radius:999px;background:#ffffff12;color:#fff;font-size:11px;font-weight:800}
+.printer-feature-points b{color:#bcebdc}
+.printer-feature-copy>small{display:block;max-width:610px;color:#d6c9e9;font-size:12px;line-height:1.6}
+.printer-feature-visual{min-width:0;position:relative;display:grid;place-items:center;min-height:280px}
+.printer-feature-window{width:min(100%,390px);padding:17px;border:1px solid #ffffff55;border-radius:22px;background:rgba(255,255,255,.94);color:#2e2938;box-shadow:0 22px 50px rgba(17,9,32,.3);transform:rotate(2deg)}
+.printer-window-top{display:flex;justify-content:space-between;align-items:center;font:800 16px Manrope,sans-serif;margin-bottom:15px}
+.printer-window-top i{font-style:normal;color:#8d8498;letter-spacing:3px}
+.printer-tabs,.printer-methods{display:grid;grid-template-columns:repeat(3,1fr);gap:5px;margin-bottom:10px}
+.printer-tabs>*{padding:8px 5px;text-align:center;border:1px solid #e6e0ed;border-radius:9px;color:#756c83;font-size:10px;font-weight:800}
+.printer-tabs b{background:#eee7fa;color:#6748a7;border-color:#d8c9ed}
+.printer-methods span{padding:9px 5px;text-align:center;border-radius:9px;background:#f4f0f9;color:#5b4b77;font-size:10px;font-weight:800}
+.printer-assignment{position:relative;display:grid;gap:5px;margin-top:12px;padding:13px;border:1px solid #e6e0ed;border-radius:12px;background:#fbfaff}
+.printer-assignment small{font-size:9px;letter-spacing:.1em;font-weight:900;color:#806ca4}
+.printer-assignment strong{font-size:14px;color:#30283b}
+.printer-assignment i{position:absolute;right:13px;bottom:12px;color:#806ca4;font-style:normal}
+.printer-ready{display:flex;align-items:center;gap:9px;padding:12px;margin-top:10px;border-radius:11px;background:#f0faf5;color:#3c866c;font-size:12px;font-weight:800}
+.printer-ready b{display:grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#d8f2e4}
+.printer-footer{display:flex;justify-content:space-between;gap:5px;margin-top:13px;padding-top:12px;border-top:1px solid #eee9f4;color:#786e85;font-size:10px;font-weight:700}
+.printer-feature-badge{position:absolute;right:-5px;bottom:3px;padding:9px 13px;border:1px solid #ffffff4d;border-radius:999px;background:#ffffff20;color:#fff;font-size:11px;font-weight:900;box-shadow:0 8px 22px #21133344}
+@media(max-width:900px){
+ .hero-login-visual{height:570px}
+ .printer-feature-card{grid-template-columns:1fr;gap:20px}
+ .printer-feature-visual{min-height:260px}
+}
+@media(max-width:520px){
+ .hero-login-visual{height:490px;padding:18px;border-radius:25px}
+ .hero-login-copy{top:24px;left:22px;right:22px}
+ .hero-login-copy strong{font-size:24px}
+ .hero-login-copy small{font-size:11px;max-width:250px}
+ .hero-login-visual .phone-device{width:188px;height:365px;margin-top:120px;border-width:7px;border-radius:34px}
+ .hero-login-visual .phone-screen-real{border-radius:25px!important}
+ .hero-login-visual .phone-screen-real>img{border-radius:23px}
+ .printer-feature-card{padding:23px 18px;border-radius:21px}
+ .printer-feature-copy h3{font-size:25px}
+ .printer-feature-copy>p{font-size:14px}
+ .printer-feature-points{gap:6px}
+ .printer-feature-points span{font-size:10px}
+ .printer-feature-window{padding:12px}
+ .printer-window-top{font-size:14px}
+ .printer-feature-badge{right:0;bottom:-5px}
+}
